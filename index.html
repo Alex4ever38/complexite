@@ -1,0 +1,1049 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+<meta charset="utf-8"/>
+<title>Jeunesse mobilisée</title>
+<meta content="Dossier de recherche en ligne sur la mobilisation des lycéens et des jeunes en France à l'automne 2026, présenté comme une cartographie des controverses : chapitres numérotés sur le contexte, les raisons, les moyens d'action, les violences, les acteurs, des cas concrets et une bibliographie. On lit chapitre par chapitre grâce à un sommaire latéral. Mise en page sobre de rapport universitaire, serif sur fond blanc, tableaux légendés avec leurs sources." name="claude:search"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400..700&amp;family=Spectral:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap" rel="stylesheet"/>
+
+
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#131518);--ink:light-dark(#1c1e22,#e6e7ea);--mute:light-dark(#5b5f68,#a3a7b0);--blue:light-dark(#23408e,#a3b4ff);--red:light-dark(#b42318,#ff9585);--grey:light-dark(#727786,#9aa0ad);--line:light-dark(#d6d8dd,#2e3239);--panel:light-dark(#f3f4f6,#1b1e23);--note:light-dark(#fbf5dc,#2b2816);--noteline:light-dark(#b0952a,#8a7a3a);--serif:"Spectral",Georgia,serif;--sans:"Commissioner",system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.62 var(--serif);font-variant-numeric:oldstyle-nums;overflow-x:clip}
+h1,h2,h3{text-wrap:balance}
+h1{font:500 clamp(34px,4.6vw,48px)/1.08 var(--serif);letter-spacing:-.01em;margin:0}
+h2{font:600 clamp(23px,2.6vw,27px)/1.2 var(--serif);margin:2.1em 0 .6em}
+h3{font:600 17px/1.35 var(--sans);margin:1.6em 0 .4em}
+.num{font:600 .7em var(--sans);font-variant-numeric:lining-nums tabular-nums;color:var(--blue);margin-right:.55em;vertical-align:.08em}
+p,li,dd{max-width:68ch}
+a{color:var(--blue);text-decoration-thickness:1px;text-underline-offset:3px}a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+b,strong{font-weight:600}
+.ui{font-family:var(--sans)}.mute{color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* Barre du haut et sommaire */
+.top{border-bottom:1px solid var(--line)}
+.top .in{max-width:1320px;margin:0 auto;padding:12px max(4vw,16px);display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px}
+.site{font:600 19px/1.25 var(--serif);color:var(--ink);text-decoration:none;margin-right:auto}
+.inst{font:14px/1.3 var(--sans);color:var(--mute)}
+.tbtn{font:500 14px var(--sans);color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:3px;min-height:44px;padding:0 14px;cursor:pointer}
+.tbtn:hover{border-color:var(--ink)}
+.layout{max-width:1320px;margin:0 auto;padding:0 max(4vw,16px);display:grid;grid-template-columns:minmax(0,1fr);column-gap:64px}
+.side h2{font:500 14px var(--sans);color:var(--mute);margin:0 0 6px}
+#toc ol{list-style:none;margin:0;padding:0}
+#toc li{max-width:none}
+#toc a{display:grid;grid-template-columns:2.1em minmax(0,1fr);padding:6px 0;font:15px/1.35 var(--sans);color:var(--ink);text-decoration:none}
+#toc a span{color:var(--mute);font-variant-numeric:tabular-nums}
+#toc a:hover{color:var(--blue)}
+#toc a[aria-current]{color:var(--blue);font-weight:600}#toc a[aria-current] span{color:var(--blue)}
+#toc .sub a{padding:3px 0 3px 2.1em;font-size:14px;color:var(--mute);grid-template-columns:2.4em minmax(0,1fr)}
+#toc .sep{border-top:1px solid var(--line);margin:10px 0 6px}
+#tocbtn{display:none}
+@media(min-width:1000px){.layout{grid-template-columns:220px minmax(0,1fr)}.side{position:sticky;top:0;align-self:start;max-height:100vh;overflow:auto;padding:38px 0 24px}}
+@media(max-width:999px){.js #tocbtn{display:inline-flex;align-items:center}.js .side h2{display:none}.js #toc:not(.open){display:none}.side{border-bottom:1px solid var(--line)}#toc{padding:6px 0 14px}.no-js .side{padding:14px 0}}
+main{padding:36px 0 56px}
+.js .view[hidden]{display:none}
+
+/* Ouverture de chapitre */
+.ch{padding-bottom:22px;border-bottom:1px solid var(--line)}
+.ch .no{font:500 15px var(--sans);color:var(--mute);margin:0 0 10px}
+.ch .chapo{font:italic 400 clamp(19px,2vw,21px)/1.5 var(--serif);color:var(--mute);margin:14px 0 0;max-width:60ch}
+.lead{font-size:20px;line-height:1.55;margin-top:28px}
+
+/* Notes de travail */
+p.todo,span.todo,p.check{font:15px/1.5 var(--sans);padding:.55em .85em;border-radius:3px;max-width:68ch}
+p.todo,span.todo{background:var(--note);border:1px dashed var(--noteline)}
+span.todo{display:inline-block;padding:.3em .6em}
+mark.todo{background:var(--note);color:inherit;border-bottom:1px dashed var(--noteline);padding:0 .25em;font:.85em var(--sans)}
+p.check{border:1px dashed var(--red)}p.check b{color:var(--red)}
+html.clean p.todo,html.clean p.check,html.clean :is(li,dd):has(> .todo),html.clean dt:has(+ dd > .todo),html.clean .years li:has(.todo),html.clean .tl li:has(.todo){display:none}
+
+/* Blocs */
+.box{background:var(--panel);padding:18px 22px;border-radius:3px}
+.box h3:first-child{margin-top:0}
+.contro{border:1px solid var(--red);padding:16px 22px;border-radius:3px;margin-top:32px}
+.contro h3{color:var(--red);margin-top:0}
+.contro p{margin-bottom:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,var(--m,280px)),1fr));gap:20px 40px}
+.seealso{margin-top:32px;font:16px/1.5 var(--sans);padding:14px 0;border-block:1px solid var(--line);max-width:none}
+
+/* Tableaux et figures */
+figure{margin:28px 0}
+.cap{font:14.5px/1.45 var(--sans);margin:0 0 10px;max-width:80ch}
+.srcline{font:14px/1.45 var(--sans);color:var(--mute);margin:10px 0 0;max-width:80ch}
+.tbl{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font:15px/1.45 var(--sans);font-variant-numeric:lining-nums tabular-nums}
+thead th{text-align:left;font-weight:600;border-top:2px solid var(--ink);border-bottom:1px solid var(--ink);padding:8px 14px 8px 0;vertical-align:bottom}
+td{border-bottom:1px solid var(--line);padding:10px 14px 10px 0;vertical-align:top}
+tbody tr:last-child td{border-bottom:2px solid var(--ink)}
+.r{text-align:right}.kt td:nth-child(3){white-space:nowrap}
+.sw{display:inline-block;width:10px;height:10px;margin-right:8px;background:var(--blue)}.sw.f{background:var(--grey)}
+.keyrow{display:flex;flex-wrap:wrap;gap:6px 22px;font:14px var(--sans);color:var(--mute);margin:0 0 10px}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack tbody tr:last-child{border-bottom:2px solid var(--ink)}.stack td{display:flow-root;border:0!important;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+
+/* Accueil */
+.tp{padding-bottom:28px;border-bottom:1px solid var(--line)}
+.series{font:500 15px/1.5 var(--sans);color:var(--mute);margin:0 0 26px}
+.tp h1{font-size:clamp(38px,5.2vw,52px)}
+.tp .sub{font:italic 400 clamp(19px,2vw,22px)/1.45 var(--serif);color:var(--mute);margin:14px 0 0;max-width:46ch}
+.question{margin-top:28px;padding-top:16px;border-top:2px solid var(--ink);max-width:60ch}
+.question h2{font:500 15px var(--sans);color:var(--mute);margin:0 0 6px}
+.question p{font:500 clamp(21px,2.4vw,26px)/1.4 var(--serif);margin:0}
+.f1{padding:22px 24px 18px;background:var(--panel);border-radius:3px}
+.scale{display:grid;grid-template-columns:2fr 4fr 1.3fr;margin-top:20px}
+.zone>span{display:block;font:600 14px/1.3 var(--sans);margin:0 6px}
+.zone>i{display:block;height:9px;margin:6px 6px 0;border:2px solid currentColor;border-bottom:0}
+.z1{color:var(--blue)}.z2{color:var(--red)}.z3{color:var(--ink)}
+.zone ol{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);color:var(--ink);border-top:2px solid var(--ink)}
+.zone li{position:relative;padding:16px 8px 0 0;font:14px/1.35 var(--sans)}
+.zone li::before{content:"";position:absolute;top:-8px;left:0;width:14px;height:14px;border-radius:50%;background:var(--panel);border:2px solid var(--ink)}
+.zone li.hot::before{background:var(--red);border-color:var(--red)}
+.zone li em{display:block;font-style:normal;color:var(--red);margin-top:2px}
+.ends{display:flex;justify-content:space-between;gap:12px;font:13.5px var(--sans);color:var(--mute);margin-top:14px}
+@media(max-width:640px){.scale{grid-template-columns:1fr;gap:18px}.zone>i{display:none}.zone ol{grid-auto-flow:row;border-top:0;border-left:2px solid var(--ink);margin:8px 0 0 7px}.zone li{padding:5px 0 5px 20px}.zone li::before{top:9px;left:-8px}.ends{display:none}}
+.front{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:8px 56px;margin-top:12px}
+.front h2{margin-top:1.4em}
+.meta{display:grid;grid-template-columns:minmax(0,9.5rem) minmax(0,1fr);margin:0;font:15px/1.5 var(--sans);font-variant-numeric:lining-nums}
+.meta dt{color:var(--mute);padding:8px 16px 8px 0;border-top:1px solid var(--line)}
+.meta dd{margin:0;padding:8px 0;border-top:1px solid var(--line)}
+.plan{list-style:none;padding:0;margin:8px 0 0;columns:2 330px;column-gap:48px}
+.plan li{break-inside:avoid;border-top:1px solid var(--line);max-width:none}
+.plan a{display:grid;grid-template-columns:2.2em minmax(0,1fr);padding:10px 0;text-decoration:none;color:var(--ink)}
+.plan .n{font:600 15px/1.7 var(--sans);font-variant-numeric:tabular-nums;color:var(--blue)}
+.plan b{font:600 18px/1.35 var(--serif)}.plan small{display:block;font:14.5px/1.45 var(--sans);color:var(--mute)}
+.plan a:hover b{color:var(--blue)}
+
+/* Contexte */
+.tl{list-style:none;padding:0;margin:14px 0 0}
+.tl li{display:grid;grid-template-columns:10.5rem minmax(0,1fr);gap:2px 24px;padding:10px 0;border-top:1px solid var(--line);max-width:none}
+.tl li:last-child{border-bottom:1px solid var(--line)}
+.tl time{font:600 15px/1.75 var(--sans);font-variant-numeric:lining-nums;color:var(--blue)}
+@media(max-width:560px){.tl li{grid-template-columns:1fr}}
+
+/* Raisons */
+.myth{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px 40px;align-items:start;margin-top:2.1em}
+.myth h2{margin:0}
+.fam{border-top:1px solid var(--ink);padding-top:12px}
+.fam h3{margin:0 0 6px}.fam p{margin:0;font-size:17px}
+
+/* Moyens */
+.def{align-items:start;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:12px 40px}
+.def p{margin-top:0}
+.bars{display:grid;gap:12px}
+.brow{display:grid;grid-template-columns:minmax(0,17em) minmax(0,1fr) 3.6em;gap:4px 16px;align-items:center;font:15px/1.35 var(--sans)}
+.track{height:14px;background:var(--panel);border-right:1px dashed var(--line)}.track i{display:block;height:100%;background:var(--blue)}
+.brow b{font:600 16px var(--sans);text-align:right;font-variant-numeric:lining-nums tabular-nums}
+@media(max-width:560px){.brow{grid-template-columns:minmax(0,1fr) 3.4em}.brow .track{grid-column:1/-1;grid-row:2}}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:8px;vertical-align:1px;background:color-mix(in srgb,var(--red) var(--p),var(--blue))}
+.means td:first-child{font-weight:600;min-width:11em}
+
+/* Violences */
+.vs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:24px 40px;margin-top:20px}
+.vs h3{margin:0 0 10px;padding-bottom:8px;border-bottom:2px solid var(--blue)}
+.vs .f h3{border-color:var(--grey)}
+.vs ul{margin:0;padding-left:20px}.vs li{margin-bottom:10px;font-size:17px}
+.spec{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:20px 28px;margin-top:16px}
+.spec>div{border-top:3px solid color-mix(in srgb,var(--red) var(--p),var(--blue));padding-top:10px}
+.spec h3{margin:0 0 6px;font:600 19px/1.3 var(--serif)}
+.spec p{margin:0;font-size:17px}
+.spec .who{display:block;font:500 14px var(--sans);color:var(--mute);margin-bottom:4px}
+
+/* Mots */
+.wtab td:first-child{font-weight:600}
+.wtab td:nth-child(2),.wtab td:nth-child(3){font:italic 16px/1.45 var(--serif)}
+.words{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:0 40px}
+.words>div{border-top:1px solid var(--line);padding:14px 0 8px}
+.words h3{margin:0 0 4px;font:600 19px/1.3 var(--serif)}
+.words p{margin:0;font-size:17px}
+
+/* Fondements */
+.doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:24px}
+.doors a{display:block;padding:16px 20px;border:1px solid var(--line);border-radius:3px;text-decoration:none;color:var(--ink)}
+.doors a:hover{border-color:var(--blue)}
+.doors b{display:block;font:600 20px/1.25 var(--serif);color:var(--blue);margin-bottom:4px}
+.doors span{font:15px/1.45 var(--sans);color:var(--mute)}
+.part{margin-top:56px}
+.part>h2{margin-top:0;padding-top:22px;border-top:1px solid var(--ink)}
+.years{list-style:none;padding:0;margin:20px 0 0}
+.years li{max-width:none;display:grid;grid-template-columns:5.5rem minmax(0,1fr);gap:2px 28px;padding:16px 0;border-top:1px solid var(--line)}
+.years .y{font:500 30px/1.15 var(--serif);font-variant-numeric:lining-nums;color:var(--blue)}
+.years h3{margin:0 0 4px}.years p{margin:0}
+@media(max-width:560px){.years li{grid-template-columns:1fr}}
+.repeat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:20px 40px;margin-top:28px}
+.repeat ul{margin:0;padding-left:20px}.repeat li{margin-bottom:8px}
+.author{display:grid;grid-template-columns:minmax(0,13rem) minmax(0,1fr);gap:8px 32px;padding:22px 0;border-top:1px solid var(--line)}
+.author h3{margin:0;font:600 20px/1.25 var(--serif)}
+.author .work{display:block;font:italic 15px/1.4 var(--serif);color:var(--mute);margin-top:4px}
+.author p{margin:0 0 12px}
+.app{background:var(--panel);padding:12px 16px;border-radius:3px;font-size:17px}
+.author p.app{margin:0}
+.app b{display:block;font:600 14px var(--sans);color:var(--blue);margin-bottom:2px}
+@media(max-width:700px){.author{grid-template-columns:1fr}}
+
+/* Acteurs */
+.syn td:first-child{font-weight:600;min-width:10em}
+.fiche{margin-top:56px}
+.fiche>h2{margin-top:0;padding-top:22px;border-top:1px solid var(--ink)}
+.fiche h3.sub{font:600 20px/1.3 var(--serif);margin:30px 0 8px}
+.qui strong{font:600 15px var(--sans)}
+.pos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px 28px;margin:14px 0}
+.pos>div{padding-top:10px;border-top:2px solid var(--blue)}.pos .f{border-color:var(--grey)}
+.pos b{display:block;font:600 14.5px var(--sans);margin-bottom:4px}
+.pos p{margin:0;font-size:17px}
+.kv{display:grid;grid-template-columns:minmax(0,10rem) minmax(0,1fr);gap:4px 24px;margin:16px 0 0}
+.kv dt{font:600 15px/1.75 var(--sans)}.kv dd{margin:0 0 8px;font-size:17px}
+@media(max-width:560px){.kv{grid-template-columns:1fr}.kv dd{margin-bottom:12px}}
+blockquote{margin:18px 0 0;padding:0 0 0 22px;border-left:2px solid var(--ink);font:italic 19px/1.5 var(--serif);max-width:60ch}
+blockquote cite{display:block;font:normal 14.5px var(--sans);color:var(--mute);margin-top:4px}
+.plist{margin:10px 0 0;padding-left:20px}.plist li{margin-bottom:8px}
+
+/* Cas concrets */
+.cas{margin-top:48px}
+.cas h2{margin:0 0 10px;padding-top:22px;border-top:1px solid var(--ink)}
+.tag{display:inline-block;font:500 14px/1 var(--sans);padding:6px 10px;border:1px solid;border-radius:2px;margin-bottom:10px}
+.t-ok{color:var(--blue)}.t-run{color:var(--grey)}.t-chk{color:var(--red);border-style:dashed}
+.cas-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:4px 40px}
+.cas h3{margin:14px 0 6px}.cas-g p{margin-top:0}
+.cas ul{padding-left:20px;margin:0}.cas li{margin-bottom:8px;font-size:17px}
+.ana{background:var(--panel);padding:14px 20px;border-radius:3px;margin-top:16px}
+.ana h3{margin-top:0}.ana p{margin:0}
+
+/* Paroles */
+.qs{counter-reset:q;list-style:none;padding:0;margin:12px 0 0;columns:2 330px;column-gap:40px}
+.qs li{counter-increment:q;break-inside:avoid;display:grid;grid-template-columns:2.4em minmax(0,1fr);padding:10px 0;border-top:1px solid var(--line);max-width:none;font-size:17px}
+.qs li::before{content:"Q" counter(q);font:600 14px/1.9 var(--sans);color:var(--blue)}
+.model{list-style:none;padding:0;margin:0}.model li{padding:8px 0;border-top:1px solid var(--line);font-size:17px}
+
+/* Incertitudes */
+.open{list-style:none;padding:0;margin:10px 0 0}
+.open li{max-width:none;display:grid;grid-template-columns:minmax(0,20rem) minmax(0,1fr);gap:6px 36px;padding:16px 0;border-top:1px solid var(--line)}
+.open h3{margin:0;font:600 19px/1.3 var(--serif)}
+.open p{margin:0}
+@media(max-width:700px){.open li{grid-template-columns:1fr}}
+.agree{list-style:none;padding:0;margin:0}.agree li{padding:7px 0 7px 28px;position:relative}
+.agree li::before{content:"";position:absolute;left:2px;top:15px;width:12px;height:7px;border-left:2px solid var(--blue);border-bottom:2px solid var(--blue);transform:rotate(-45deg)}
+.paths{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px 28px}
+.paths>div{border-top:1px solid var(--ink);padding-top:10px}
+.paths h3{margin:0 0 6px}.paths p{margin:0;font-size:17px}
+
+/* Bibliographie */
+.k{display:inline-block;font:500 13px/1 var(--sans);padding:4px 7px;border:1px solid;border-radius:2px;margin-right:8px;vertical-align:2px;white-space:nowrap;font-style:normal}
+.k-inst{color:var(--grey)}.k-eng{color:var(--red)}.k-pre{color:var(--blue)}.k-rech{color:var(--blue);background:color-mix(in srgb,var(--blue) 10%,transparent)}.k-jur{color:var(--ink)}
+.legend{display:flex;flex-wrap:wrap;gap:10px 24px;font:14.5px var(--sans);margin-top:18px}
+.legend span{display:inline-flex;align-items:center}
+details.cat{margin-top:28px}
+details.cat summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:baseline;gap:16px;min-height:44px;padding:12px 0 8px;border-top:1px solid var(--ink);font:600 22px/1.25 var(--serif)}
+details.cat summary::-webkit-details-marker{display:none}
+details.cat summary::after{content:"Replier";font:500 14px var(--sans);color:var(--blue)}
+details.cat:not([open]) summary::after{content:"Déplier"}
+.bib{list-style:none;padding:0;margin:0}
+.bib li{max-width:78ch;padding:10px 0;border-top:1px solid var(--line);font-size:17px}
+.bib .c{display:block;font:14.5px/1.45 var(--sans);color:var(--mute);margin-top:3px}
+
+/* Démarche */
+.steps{counter-reset:s;list-style:none;padding:0;margin:12px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px 28px}
+.steps li{counter-increment:s;border-top:1px solid var(--ink);padding-top:10px;max-width:none;font-size:17px}
+.steps li::before{content:"Étape " counter(s);display:block;font:500 14px var(--sans);color:var(--blue);margin-bottom:2px}
+.steps b{display:block;font:600 18px/1.3 var(--serif)}
+.neutral{padding-left:20px}.neutral li{margin-bottom:8px}
+
+/* Références, pagination, pied de page */
+.src{margin-top:48px;padding-top:14px;border-top:1px solid var(--line)}
+.src h2{font:600 15px var(--sans);margin:0 0 8px}
+.src ol{margin:0;padding-left:2.2em;font:14.5px/1.5 var(--sans);font-variant-numeric:lining-nums;columns:2 300px;column-gap:44px}
+.src li{break-inside:avoid;margin-bottom:4px}
+.pager{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:56px;padding-top:16px;border-top:2px solid var(--ink)}
+.pager a{display:block;padding:4px 0;text-decoration:none;color:var(--ink);font:600 18px/1.3 var(--serif)}
+.pager a span{display:block;font:500 14px var(--sans);color:var(--mute);margin-bottom:2px}
+.pager a:hover{color:var(--blue)}
+.pager .nx{grid-column:2;text-align:right}
+.foot{border-top:1px solid var(--line)}
+.foot .in{max-width:1320px;margin:0 auto;padding:22px max(4vw,16px) 40px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 32px;font:14.5px/1.5 var(--sans);color:var(--mute)}
+.foot p{margin:0}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="top"><div class="in">
+<a class="site" href="#accueil">Jeunesse mobilisée : jusqu'où ?</a>
+<span class="inst">Cartographie des controverses, Centrale Lille</span>
+<button aria-pressed="false" class="tbtn" id="notesbtn" type="button">Masquer les notes de travail</button>
+<button aria-controls="toc" aria-expanded="false" class="tbtn" id="tocbtn" type="button">Sommaire</button>
+</div></header>
+<div class="layout"><aside class="side"><h2>Sommaire</h2><nav aria-label="Sommaire" id="toc"><ol><li><a href="#accueil"><span></span>Présentation</a></li><li><a href="#contexte"><span>1</span>Le contexte</a></li><li><a href="#raisons"><span>2</span>Les raisons de la mobilisation</a></li><li><a href="#moyens"><span>3</span>Les moyens d'action</a></li><li><a href="#violences"><span>4</span>Zoom : les violences</a></li><li><a href="#mots"><span>5</span>La bataille des mots</a></li><li><a href="#fondements"><span>6</span>Les fondements</a></li><li class="sub"><a href="#histoire"><span>6.1</span>Histoire</a></li><li class="sub"><a href="#philosophie"><span>6.2</span>Philosophie et sociologie</a></li><li><a href="#acteurs"><span>7</span>Les acteurs</a></li><li><a href="#cas"><span>8</span>Cas concrets</a></li><li><a href="#paroles"><span>9</span>Paroles d'acteurs</a></li><li><a href="#incertitudes"><span>10</span>Zones d'incertitude</a></li><li aria-hidden="true" class="sep"></li><li><a href="#bibliographie"><span></span>Bibliographie et sitographie</a></li><li><a href="#demarche"><span></span>Notre démarche</a></li></ol></nav></aside><main>
+<!-- ============ ACCUEIL ============ -->
+
+<section class="view" id="accueil">
+<div class="tp">
+<p class="series">Cartographie des controverses<br/>Centrale Lille, année 2026-2027</p>
+<h1>Jeunesse mobilisée : jusqu'où ?</h1>
+<p class="sub">Les raisons, les moyens et les limites de la mobilisation des jeunes, à partir du mouvement lycéen de l'automne 2026.</p>
+<div class="question"><h2>Problématique</h2><p>Pourquoi et comment la jeunesse se mobilise-t-elle, et à partir de quand ses moyens d'action deviennent-ils illégitimes ?</p></div>
+</div>
+<figure class="f1">
+<figcaption class="cap"><b>Figure 1.</b> Les moyens d'action de la jeunesse, du plus consensuel au plus contesté. Les acteurs s'accordent sur les deux extrémités ; leur désaccord porte sur le milieu de l'échelle.</figcaption>
+<div class="scale">
+<div class="zone z1"><span>Légitime pour presque tous les acteurs</span><i></i><ol><li>Pétition, cause défendue en ligne</li><li>Manifestation déclarée</li></ol></div>
+<div class="zone z2"><span>Zone de désaccord</span><i></i><ol><li>Grève</li><li class="hot">Blocus de lycée<em>le point le plus disputé</em></li><li>Occupation</li><li>Désobéissance civile non violente</li></ol></div>
+<div class="zone z3"><span>Condamné par presque tous</span><i></i><ol><li>Dégradations, violences</li></ol></div>
+</div>
+<div aria-hidden="true" class="ends"><span>Plus consensuel</span><span>Plus contesté</span></div>
+<p class="srcline">Source : synthèse du chapitre 3, d'après les positions des acteurs étudiés. Détail juridique au <a href="#moyens">tableau 2</a>.</p>
+</figure>
+<div class="front">
+<div>
+<h2>Résumé</h2>
+<p>À l'automne 2026, un mouvement parti d'un lycée de Créteil s'étend à des centaines d'établissements en France. Les lycéens réclament des professeurs remplacés, plus de moyens et de meilleures conditions d'étude. Pétitions, manifestations, blocus : les formes d'action se multiplient, et certaines débouchent sur des violences, du côté de manifestants comme du côté des forces de l'ordre.</p>
+<p>Ce mouvement pose une question ancienne : quels moyens une jeunesse qui veut se faire entendre peut-elle légitimement employer ? Pour le gouvernement, aucune violence n'est légitime. Pour certains élus, chercheurs ou militants, la frontière est plus floue. Pour les ONG, la question se pose aussi pour l'usage de la force par l'État face à des mineurs.</p>
+<p>Ce site ne cherche pas à trancher. Il cartographie la controverse : il présente les raisons de la mobilisation, ses moyens, les acteurs qui en débattent, leurs arguments et ce qui reste incertain.</p>
+</div>
+<div>
+<h2>Le dossier en bref</h2>
+<dl class="meta">
+<dt>Objet</dt><dd>Le mouvement lycéen de l'automne 2026 et la légitimité de ses moyens d'action</dd>
+<dt>Période étudiée</dt><dd>Septembre à décembre 2026</dd>
+<dt>Méthode</dt><dd>Cartographie des controverses, d'après Bruno Latour (<a href="#demarche">notre démarche</a>)</dd>
+<dt>Acteurs étudiés</dt><dd><a href="#acteurs">7 groupes d'acteurs</a></dd>
+<dt>Cas analysés</dt><dd><a href="#cas">3 cas concrets</a></dd>
+<dt>Références</dt><dd><a href="#bibliographie">40 sources</a>, classées par orientation</dd>
+<dt>Entretiens</dt><dd><mark class="todo">nombre à compléter</mark></dd>
+</dl>
+</div>
+</div>
+<h2>Plan du dossier</h2>
+<ol class="plan"><li><a href="#contexte"><span class="n">1</span><span><b>Le contexte</b><small>Le mouvement de l'automne 2026 en dates et en chiffres.</small></span></a></li><li><a href="#raisons"><span class="n">2</span><span><b>Les raisons de la mobilisation</b><small>Pourquoi les jeunes se mobilisent.</small></span></a></li><li><a href="#moyens"><span class="n">3</span><span><b>Les moyens d'action</b><small>De la pétition au blocus : le répertoire de la jeunesse.</small></span></a></li><li><a href="#violences"><span class="n">4</span><span><b>Zoom : les violences</b><small>Quand la mobilisation déborde, des deux côtés.</small></span></a></li><li><a href="#mots"><span class="n">5</span><span><b>La bataille des mots</b><small>Avant même de juger les faits, chaque acteur les a déjà nommés.</small></span></a></li><li><a href="#fondements"><span class="n">6</span><span><b>Les fondements</b><small>Histoire des mouvements de jeunes et théories de la violence légitime.</small></span></a></li><li><a href="#acteurs"><span class="n">7</span><span><b>Les acteurs</b><small>Sept points de vue, présentés avec la même structure.</small></span></a></li><li><a href="#cas"><span class="n">8</span><span><b>Cas concrets</b><small>Trois faits réels analysés à la lumière de la théorie.</small></span></a></li><li><a href="#paroles"><span class="n">9</span><span><b>Paroles d'acteurs</b><small>Nos entretiens.</small></span></a></li><li><a href="#incertitudes"><span class="n">10</span><span><b>Zones d'incertitude</b><small>Ce qui reste ouvert, et les pistes proposées.</small></span></a></li><li><a href="#bibliographie"><span class="n"></span><span><b>Bibliographie et sitographie</b><small>Toutes nos sources, avec leur orientation.</small></span></a></li><li><a href="#demarche"><span class="n"></span><span><b>Notre démarche</b><small>Comment nous avons construit cette cartographie.</small></span></a></li></ol>
+<nav aria-label="Chapitres voisins" class="pager"><a class="nx" href="#contexte"><span>Suivant</span>1. Le contexte</a></nav>
+</section>
+<!-- ============ CONTEXTE ============ -->
+
+<section class="view" id="contexte">
+<header class="ch"><p class="no">Chapitre 1</p><h1>Le contexte</h1><p class="chapo">Un mouvement lycéen d'une ampleur rare, parti de Créteil en septembre 2026.</p></header>
+<div class="body">
+<h2><span class="num">1.1</span>Le mouvement de l'automne 2026</h2>
+<p>Le mouvement démarre le 21 septembre 2026 au lycée Saint-Exupéry de Créteil, puis s'étend de proche en proche, porté par les réseaux sociaux. Les lycéens dénoncent le manque de professeurs et de personnels, des lycées délabrés, des classes surchargées et le stress lié à Parcoursup. Les étudiants rejoignent ensuite le mouvement.</p>
+<p>Très vite, des blocus dégénèrent dans certaines villes : dégradations, incendies, affrontements. En parallèle, des lycéens sont blessés lors d'interventions policières. Le débat public se focalise alors sur la violence, au risque de laisser les revendications au second plan.</p>
+<h2><span class="num">1.2</span>Chiffres clés</h2>
+<figure>
+<figcaption class="cap"><b>Tableau 1.</b> Chiffres clés du mouvement, avec leur date et leur source.</figcaption>
+<p class="keyrow"><span><i class="sw"></i>Côté lycéens</span><span><i class="sw f"></i>Côté forces de l'ordre et autorités</span></p>
+<div class="tbl"><table class="stack kt"><thead><tr><th>Indicateur</th><th>Valeur</th><th>Date</th><th>Source</th></tr></thead>
+<tbody><tr><td><i class="sw"></i>Lycées touchés (blocages et tentatives)</td><td>356, environ 1 sur 10</td><td>30 sept. 2026</td><td>Planète Grandes Écoles</td></tr><tr><td><i class="sw"></i>Interpellations dans la journée</td><td>625</td><td>30 sept. 2026</td><td>Planète Grandes Écoles</td></tr><tr><td><i class="sw"></i>Gardes à vue depuis le début, dont mineurs</td><td>5 060, dont 4 406 mineurs (87 %)</td><td>5 oct. 2026</td><td>Ministère de la Justice</td></tr><tr><td><i class="sw"></i>Élèves blessés</td><td>215</td><td>oct. 2026</td><td>Syndicat des avocats de France (Sud Radio)</td></tr><tr><td><i class="sw f"></i>Policiers et gendarmes blessés</td><td>plus de 300</td><td>1er oct. 2026</td><td>AFP</td></tr><tr><td><i class="sw f"></i>Lycées fermés par les autorités</td><td>environ 400</td><td>2 oct. 2026</td><td>AFP</td></tr></tbody></table></div>
+<p class="srcline">Note : les chiffres proviennent de sources différentes et ne mesurent pas tous la même chose. Les organisations lycéennes rappellent que la majorité des blocages se sont déroulés sans incident.</p>
+</figure>
+<h2><span class="num">1.3</span>Chronologie</h2>
+<ol class="tl">
+<li><time>21 septembre 2026</time>Premier blocus au lycée Saint-Exupéry de Créteil.</li>
+<li><time>28-30 septembre</time>Le mouvement s'étend : plusieurs centaines de lycées touchés, premiers affrontements, un lycéen grièvement blessé à l'œil à Tours.</li>
+<li><time>1er octobre</time>Journée la plus violente. Matignon parle de « violences urbaines » et met en cause LFI.</li>
+<li><time>2 octobre</time>Environ 400 lycées fermés, manifestations interdites aux abords. Les organisations lycéennes sont reçues par le ministre puis à l'Élysée.</li>
+<li><time>Octobre</time>Le Défenseur des droits, Amnesty International et Human Rights Watch alertent sur l'usage de la force contre des mineurs.</li>
+<li><time>13 novembre</time>Rassemblement de proviseurs à Paris contre les violences visant les personnels.</li>
+<li><time>Mi-novembre</time>Le gouvernement annonce une judiciarisation systématique des actes visant les personnels de l'Éducation nationale.</li>
+<li><time>Décembre</time><span class="todo">À compléter : les événements de décembre, au fil de l'actualité.</span></li>
+</ol>
+<h2><span class="num">1.4</span>Le mouvement de 2026 dans une histoire plus longue</h2>
+<p>La jeunesse se mobilise régulièrement, pour l'école mais aussi pour d'autres causes : marches pour le climat de 2019, réforme des retraites, mobilisations contre Parcoursup en 2018. Le mouvement de 2026 s'inscrit aussi dans une vague internationale : la Fondation Jean-Jaurès le rapproche des mobilisations de la « Gen Z » de 2025 dans plusieurs pays. L'histoire détaillée est sur la page <a href="#histoire">Histoire</a>.</p>
+<div class="src"><h2>Références du chapitre</h2><ol>
+<li><a href="https://www.planetegrandesecoles.com/?p=130753">Planète Grandes Écoles</a></li>
+<li><a href="https://www.justice.gouv.fr/sites/default/files/2026-11/etude_mouvement_lyceen_2026.pdf">Ministère de la Justice</a></li>
+<li><a href="https://www.dhnet.be/dernieres-depeches/2026/10/01/blocage-des-lycees-matignon-condamne-des-violences-urbaines-et-incrimine-lfi-G63VXBGCRZGI7PG73CKDVHFV5Q/">Dhnet / AFP</a></li>
+<li><a href="https://www.sudradio.fr/sud-radio/blocus-des-lycees-le-syndicat-des-avocats-denonce-les-methodes-de-la-police">Sud Radio</a></li>
+<li><a href="https://www.lecourrierdelatlas.com/?p=217665">Le Courrier de l'Atlas</a></li>
+<li><a href="https://www.amnesty.fr/actualites/france-mouvement-lyceens-blocus-lycees-point-sur-la-situation/">Amnesty International</a></li>
+<li><a href="https://www.jean-jaures.org/publication/qui-aurait-pu-predire-lire-la-mobilisation-lyceenne-a-lechelle-internationale/">Fondation Jean-Jaurès</a></li>
+</ol></div>
+<nav aria-label="Chapitres voisins" class="pager"><a class="pv" href="#accueil"><span>Précédent</span>Présentation du dossier</a><a class="nx" href="#raisons"><span>Suivant</span>2. Les raisons de la mobilisation</a></nav>
+</div>
+</section>
+<!-- ============ RAISONS ============ -->
+
+<section class="view" id="raisons">
+<header class="ch"><p class="no">Chapitre 2</p><h1>Les raisons de la mobilisation</h1><p class="chapo">Une jeunesse dépolitisée ? Les sociologues montrent plutôt une jeunesse qui s'engage autrement.</p></header>
+<div class="body">
+<div class="myth">
+<h2><span class="num">2.1</span>Une jeunesse moins politisée ? Une idée reçue</h2>
+<p class="box" style="margin:0">On entend souvent que les jeunes se désintéressent de la politique. La sociologue Anne Muxel conteste cette idée : selon elle, les jeunes ne sont pas dépolitisés, ils entretiennent un rapport différent à la politique et utilisent leur propre répertoire d'action. Ils votent moins, mais signent des pétitions, manifestent et défendent des causes en ligne.</p>
+</div>
+<h2><span class="num">2.2</span>Trois familles de raisons</h2>
+<div class="grid">
+<div class="fam"><h3>Les conditions d'étude</h3><p>En 2026, les revendications portent d'abord sur le quotidien : professeurs absents ou non remplacés, classes surchargées, bâtiments dégradés, emplois du temps chargés, pression de Parcoursup. Le sociologue Ulysse Rabaté note que les mots d'ordre restent très concrets : des professeurs, des infirmières, des chaises, des tables.</p></div>
+<div class="fam"><h3>L'avenir</h3><p>Les jeunes se mobilisent aussi sur des sujets qui engagent leur futur : climat, retraites, précarité, accès aux études supérieures. Ces causes dépassent l'école et rejoignent des mobilisations plus larges.</p></div>
+<div class="fam"><h3>Le sentiment de ne pas être écouté</h3><p>Un ressort revient souvent : l'impression que les moyens « classiques » ne servent à rien. Un texte de mobilisation lycéenne de 2026 explique que les pétitions et les manifestations n'ont suscité aucune réponse. Un rapport de l'Assemblée nationale fait le même constat plus largement : l'impression que voter ne sert à rien alimente le recours à des formes d'action plus radicales.</p></div>
+</div>
+<h2><span class="num">2.3</span>Qui se mobilise ?</h2>
+<p>Le mouvement de 2026 a une particularité : il a été très présent dans les lycées des quartiers populaires, avant de gagner des établissements mieux dotés. Pour Ulysse Rabaté, c'est le signe d'un « surgissement » de la jeunesse populaire dans le champ politique. Pour la sociologue Valérie Becquet, la dynamique est partie « du bas », de proche en proche, et non d'une organisation nationale.</p>
+<div class="contro">
+<h3>Le point de controverse : spontané ou instrumentalisé ?</h3>
+<p>Les acteurs ne s'accordent pas sur les raisons du mouvement. Pour le gouvernement et une partie de la droite, la mobilisation a été attisée, voire instrumentalisée, par La France insoumise. Pour les organisations lycéennes, LFI et de nombreux chercheurs, elle est spontanée et répond à de vrais problèmes. L'historien Robi Morder rappelle que l'accusation de manipulation revient dans presque tous les mouvements lycéens.</p>
+</div>
+<p class="todo" style="margin-top:24px">À compléter : une ou deux citations tirées de nos entretiens avec des lycéens.</p>
+<div class="src"><h2>Références du chapitre</h2><ol>
+<li><a href="https://fls.sysu.edu.cn/lecturefrc/docs/20180416200432741890.pdf">Anne Muxel, entretien</a></li>
+<li><a href="https://www.politis.fr/articles/2026/09/analyse-mobilisation-lycees-quartiers-populaires-avant-garde/">Politis, Ulysse Rabaté</a></li>
+<li><a href="https://www.lecourrierdelatlas.com/?p=217665">Le Courrier de l'Atlas</a></li>
+<li><a href="https://www.assemblee-nationale.fr/dyn/16/rapports/cion_lois/l16b1864_rapport-information.pdf">Assemblée nationale, rapport d'information</a></li>
+<li><a href="https://www.publicsenat.fr/actualites/politique/blocus-des-lycees-une-fois-sorti-du-tube-le-dentifrice-ne-rentre-plus">Public Sénat</a></li>
+<li><a href="https://lcp.fr/actualites/blocage-des-lycees-matignon-evoque-des-violences-urbaines-et-denonce-une-manoeuvre-de">LCP</a></li>
+</ol></div>
+<nav aria-label="Chapitres voisins" class="pager"><a class="pv" href="#contexte"><span>Précédent</span>1. Le contexte</a><a class="nx" href="#moyens"><span>Suivant</span>3. Les moyens d'action</a></nav>
+</div>
+</section>
+<!-- ============ MOYENS ============ -->
+
+<section class="view" id="moyens">
+<header class="ch"><p class="no">Chapitre 3</p><h1>Les moyens d'action</h1><p class="chapo">De la pétition au blocus : comment la jeunesse se fait entendre.</p></header>
+<div class="body">
+<h2><span class="num">3.1</span>Un « répertoire d'action collective »</h2>
+<div class="def">
+<p class="box" style="margin:0">Le sociologue et historien américain Charles Tilly a forgé la notion de <strong>répertoire d'action collective</strong> : l'ensemble limité des moyens de protestation qu'un groupe connaît et juge utilisables à une époque donnée.</p>
+<div>
+<p style="margin-top:0">Un groupe ne choisit pas ses moyens au hasard : il puise dans ce répertoire, qui évolue avec le temps. La grève, la manifestation de rue et l'occupation de locaux en font partie aujourd'hui.</p>
+<p>La jeunesse a son propre répertoire, que Tilly appellerait un « répertoire tactique » : certains moyens lui sont propres, comme le blocus de lycée.</p>
+</div>
+</div>
+<h2><span class="num">3.2</span>Ce que font vraiment les jeunes</h2>
+
+<figure><figcaption class="cap"><b>Figure 2.</b> Part des 15-30 ans ayant pratiqué chaque forme de participation dans l'année.</figcaption><div class="bars">
+<div class="brow"><span>Signé une pétition ou défendu une cause en ligne (2024)</span><div class="track"><i style="width:41%"></i></div><b>41 %</b></div>
+<div class="brow"><span>Participé à une manifestation ou à une grève (2024)</span><div class="track"><i style="width:30%"></i></div><b>30 %</b></div>
+<div class="brow"><span>Signé une pétition ou défendu une cause en ligne (2025)</span><div class="track"><i style="width:40%"></i></div><b>40 %</b></div>
+</div>
+<p class="srcline">Source : baromètre DJEPVA sur la jeunesse, INJEP / CRÉDOC, éditions 2024 et 2025.</p></figure>
+<p>En 2025, la pétition reste la première forme de participation. Ces chiffres rappellent que l'immense majorité de l'engagement des jeunes passe par des moyens pacifiques et légaux.</p>
+<h2><span class="num">3.3</span>Les moyens, du plus consensuel au plus contesté</h2>
+
+
+<figure><figcaption class="cap"><b>Tableau 2.</b> Les moyens d'action, classés du plus consensuel au plus contesté. La pastille va du bleu (consensuel) au rouge (contesté).</figcaption><div class="tbl"><table class="stack means">
+<thead><tr><th>Moyen d'action</th><th>Cadre légal</th><th>Qui l'utilise</th><th>Comment il est perçu</th></tr></thead>
+<tbody>
+<tr><td><i class="dot" style="--p:0%"></i>Pétition, cause défendue en ligne</td><td>Légal</td><td>Le plus répandu (40 % des jeunes en 2025)</td><td>Consensuel, mais jugé peu efficace par certains jeunes</td></tr>
+<tr><td><i class="dot" style="--p:12%"></i>Manifestation déclarée</td><td>Légal (droit de manifester, y compris pour les mineurs)</td><td>Fréquent</td><td>Légitime pour presque tous les acteurs</td></tr>
+<tr><td><i class="dot" style="--p:30%"></i>Grève</td><td>Les lycéens n'ont pas de droit de grève : ce ne sont pas des travailleurs, ils ont une obligation d'assiduité</td><td>Fréquent chez les étudiants</td><td>Débattu pour les lycéens</td></tr>
+<tr><td><i class="dot" style="--p:50%"></i>Blocus de lycée</td><td>Intrusion ou maintien dans un établissement pour en troubler le fonctionnement : jusqu'à 1 an de prison et 7 500 € d'amende (Code pénal, art. 431-22). Rarement poursuivi en pratique</td><td>Moyen typique des lycéens</td><td>Le point le plus disputé : action politique pour les uns, entrave illégale pour les autres</td></tr>
+<tr><td><i class="dot" style="--p:66%"></i>Occupation</td><td>Délit aggravé en réunion</td><td>Plus rare</td><td>Contesté</td></tr>
+<tr><td><i class="dot" style="--p:80%"></i>Désobéissance civile non violente</td><td>Illégale par définition, mais publique et pacifique</td><td>Rare</td><td>Défendue par certains philosophes, contestée par d'autres</td></tr>
+<tr><td><i class="dot" style="--p:100%"></i>Dégradations, violences</td><td>Délits ou crimes de droit commun, quel que soit le contexte</td><td>Une minorité</td><td>Condamné par presque tous les acteurs, avec des nuances sur la manière de les juger</td></tr>
+</tbody>
+</table></div>
+<p class="srcline">Sources : Code pénal, art. 431-22 ; Club des juristes ; 75 secondes ; baromètre DJEPVA 2025.</p></figure>
+<div class="contro">
+<h3>Le point de controverse : le blocus</h3>
+<p>Tous les acteurs s'accordent sur les deux extrémités : la pétition est légitime, l'agression d'une personne ne l'est pas. Le désaccord porte sur le milieu, et d'abord sur le blocus. Une syndicaliste citée par L'Étudiant estime qu'un blocus ne pose pas de problème tant qu'on laisse passer ceux qui veulent aller en cours. Le droit, lui, le qualifie souvent de délit. C'est ici que commence la question de l'illégitimité.</p>
+</div>
+<div class="src"><h2>Références du chapitre</h2><ol>
+<li><a href="https://www.schoolmouv.fr/cours/l-evolution-des-formes-de-l-action-collective/">Schoolmouv, répertoire d'action collective</a></li>
+<li><a href="https://www.digischool.fr/articles/orientation/vie-etudiante/barometre-jeunesse-djepva-2024">Baromètre DJEPVA 2024</a></li>
+<li><a href="https://www.vie-publique.fr/en-bref/300215-des-jeunes-moins-optimistes-en-2025">Vie publique, baromètre 2025</a></li>
+<li><a href="https://www.leclubdesjuristes.com/droit/blocage-dun-lycee-que-dit-la-loi-17847/">Club des juristes</a></li>
+<li><a href="https://www.75secondes.fr/etudes/bloquer-son-etablissement-que-dit-la-loi">75 secondes</a></li>
+<li><a href="https://www.letudiant.fr/lycee/mobilisation-lyceenne-les-syndicats-partages-face-aux-reponses-du-ministere.html">L'Étudiant</a></li>
+</ol></div>
+<nav aria-label="Chapitres voisins" class="pager"><a class="pv" href="#raisons"><span>Précédent</span>2. Les raisons de la mobilisation</a><a class="nx" href="#violences"><span>Suivant</span>4. Zoom : les violences</a></nav>
+</div>
+</section>
+<!-- ============ VIOLENCES ============ -->
+
+<section class="view" id="violences">
+<header class="ch"><p class="no">Chapitre 4</p><h1>Zoom : les violences</h1><p class="chapo">Quand la mobilisation déborde : des violences des deux côtés, et un désaccord profond sur la manière de les juger.</p></header>
+<div class="body">
+<h2><span class="num">4.1</span>Deux violences, une même question</h2>
+<p>Pendant le mouvement de l'automne 2026, la violence a pris deux formes. D'un côté, des dégradations, des incendies d'établissements et des agressions de personnels ou de policiers, commis par certains manifestants. De l'autre, des lycéens blessés lors d'interventions des forces de l'ordre, et des milliers de mineurs placés en garde à vue. Le débat porte autant sur les faits que sur leur légitimité.</p>
+<div class="vs">
+<div>
+<h3>Violences attribuées à des manifestants</h3>
+<ul>
+<li>Des incendies ont touché des établissements, comme le lycée Nelson-Mandela à Nantes, partiellement incendié début octobre.</li>
+<li>Des proviseurs et des personnels ont été menacés ou agressés. Le 13 novembre, des chefs d'établissement se sont rassemblés à Paris pour dénoncer ces violences.</li>
+<li>Plus de 300 policiers et gendarmes ont été blessés au 1er octobre, selon le ministère de l'Intérieur.</li>
+<li>Qui sont les auteurs ? Des enseignants témoignent que « parfois, ce ne sont pas nos élèves ». La distinction entre lycéens mobilisés et personnes extérieures est au cœur du débat.</li>
+</ul>
+</div>
+<div class="f">
+<h3>Violences attribuées aux forces de l'ordre</h3>
+<ul>
+<li>Le Syndicat des avocats de France dénombre 215 élèves blessés et dénonce des réactions disproportionnées ; 10 enquêtes de l'IGPN étaient ouvertes.</li>
+<li>Un lycéen a été grièvement blessé à l'œil lors du blocus de son lycée à Tours, le 30 septembre.</li>
+<li>Le Défenseur des droits s'est autosaisi du cas d'un enfant de 14 ans blessé au visage à Saint-Ouen-l'Aumône. Il a reçu de nombreuses saisines sur le recours à la force, l'usage d'armes et la pratique des nasses.</li>
+<li>17 mineurs ont passé une nuit au dépôt du tribunal de Bobigny, ce qui a suscité la « plus vive préoccupation » du Défenseur des droits.</li>
+</ul>
+</div>
+</div>
+<h2><span class="num">4.2</span>Où passe la frontière ? Trois positions</h2>
+<div class="spec">
+<div style="--p:0%"><span class="who">Emmanuel Macron</span><h3>Aucune violence n'est légitime en démocratie</h3><p>Tous les débats sont légitimes, la violence ne l'est jamais. L'usage de la force par l'État est encadré par la loi et proportionné.</p></div>
+<div style="--p:50%"><span class="who">Amnesty International</span><h3>Inacceptables des deux côtés, mais pas équivalentes</h3><p>Les violences de certains manifestants ne sont pas acceptables, mais même face à elles, la force doit rester proportionnée, surtout face à des mineurs.</p></div>
+<div style="--p:100%"><span class="who">Position minoritaire : le maire LFI de Saint-Denis</span><h3>La violence des manifestants peut se comprendre</h3><p>Pour certains élus, la violence peut être légitime même s'il vaut mieux l'éviter, ou être une réponse à celle des forces de l'ordre.</p></div>
+</div>
+<p style="margin-top:28px">Le sociologue Olivier Fillieule et le politiste Fabien Jobard ajoutent un élément : selon eux, la brutalisation du maintien de l'ordre en France depuis 2016 contribue elle-même à l'escalade. Le gouvernement conteste cette lecture et affirme que les interventions sont proportionnées.</p>
+<p class="seealso">Voir aussi le chapitre 5, <a href="#mots">La bataille des mots</a> : « casseurs » ou « manifestants », « violences policières » ou « usage de la force », chaque mot cadre déjà les faits.</p>
+<div class="src"><h2>Références du chapitre</h2><ol>
+<li><a href="https://www.dhnet.be/dernieres-depeches/2026/11/16/contestation-de-la-jeunesse-le-gouvernement-durcit-le-ton-face-aux-violences-B52IKJDFPBCHBKZFWFBI2SQ2SM/">Dhnet / AFP, Nantes</a></li>
+<li><a href="https://www.letudiant.fr/educpros/actualite/on-n-a-pas-signe-pour-ca-les-personnels-de-direction-eprouves-par-les-violences-dans-les-lycees.html">L'Étudiant, proviseurs</a></li>
+<li><a href="https://www.sudradio.fr/societe/mouvement-lyceen-parfois-ce-ne-sont-pas-nos-eleves">Sud Radio, enseignants</a></li>
+<li><a href="https://www.sudradio.fr/sud-radio/blocus-des-lycees-le-syndicat-des-avocats-denonce-les-methodes-de-la-police">Sud Radio, avocats</a></li>
+<li><a href="https://www.pass-education.fr/impact/officiel/mobilisations-lyceennes-le-defenseur-des-droits-surveille-les-interven/">Pass Éducation, Défenseur des droits</a></li>
+<li><a href="https://www.linfodurable.fr/mineurs-detenus-au-depot-de-bobigny-le-defenseur-des-droits-exprime-sa-plus-vive-preoccupation">L'Info durable, Bobigny</a></li>
+<li><a href="https://lcp.fr/actualites/blocages-de-lycees-rien-ne-legitime-la-violence-reagit-emmanuel-macron-442723">LCP, Emmanuel Macron</a></li>
+<li><a href="https://www.amnesty.fr/actualites/france-mouvement-lyceens-blocus-lycees-point-sur-la-situation/">Amnesty International</a></li>
+<li><a href="https://hrw.org/fr/news/2026/10/14/les-manifestations-des-lyceens-francais-accueillies-par-un-recours-excessif-a-la">Human Rights Watch</a></li>
+<li><a href="https://www.brut.media/fr/articles/blocages-des-lycees-le-ministre-de-l-interieur-refute-toute-intervention-disproportionnee">Brut, ministre de l'Intérieur</a></li>
+<li><a href="https://bibliotheques-numeriques.defense.gouv.fr/impression/document/ec145ff2-27a3-47ca-a03d-3778f800cfd9">Fiche de lecture, Politiques du désordre</a></li>
+</ol></div>
+<nav aria-label="Chapitres voisins" class="pager"><a class="pv" href="#moyens"><span>Précédent</span>3. Les moyens d'action</a><a class="nx" href="#mots"><span>Suivant</span>5. La bataille des mots</a></nav>
+</div>
+</section>
+<!-- ============ MOTS ============ -->
+
+<section class="view" id="mots">
+<header class="ch"><p class="no">Chapitre 5</p><h1>La bataille des mots</h1><p class="chapo">Avant même de juger les faits, chaque acteur les a déjà nommés.</p></header>
+<div class="body">
+<p class="lead">Pour décrire les mêmes événements, les acteurs choisissent des mots différents. Ces mots ne sont pas neutres : ils « cadrent » la manière de voir les faits. Parler de « violences urbaines », c'est suggérer que l'usage de la force est justifié. Parler de « répression », c'est suggérer que l'État est violent.</p>
+<h2><span class="num">5.1</span>Qui dit quoi</h2>
+<figure><figcaption class="cap"><b>Tableau 3.</b> Les mots employés par chaque acteur pour décrire les mêmes faits.</figcaption><div class="tbl"><table class="stack wtab">
+<thead><tr><th>Acteur</th><th>Mots pour les manifestants</th><th>Mots pour les forces de l'ordre</th><th>Ce que ça suggère</th></tr></thead>
+<tbody>
+<tr><td>Gouvernement</td><td>« Violences urbaines », « fauteurs de troubles »</td><td>« Fermeté », « proportionnalité »</td><td>Le mouvement n'est plus une contestation, c'est un trouble à l'ordre public</td></tr>
+<tr><td>Président de la République</td><td>« Rien ne légitime la violence »</td><td></td><td>Aucune violence n'est légitime</td></tr>
+<tr><td>La France insoumise</td><td>Mobilisation « spontanée »</td><td>« Répression »</td><td>L'État crée la violence</td></tr>
+<tr><td>ONG (Amnesty, HRW)</td><td>« Violences de certains manifestants »</td><td>« Recours excessif à la force »</td><td>Les deux existent ; la force doit rester proportionnée</td></tr>
+<tr><td>Organisations lycéennes</td><td>« Blocus », « mobilisation »</td><td>« Violences policières »</td><td>Le blocus est une action politique légitime</td></tr>
+</tbody>
+</table></div>
+<p class="srcline">Sources : LCP, Amnesty International, Human Rights Watch, déclarations des organisations lycéennes (voir les références du chapitre).</p></figure>
+<h2><span class="num">5.2</span>Cinq mots disputés</h2>
+<div class="words">
+<div><h3>« Casseurs » ou « manifestants » ?</h3><p>Désigner quelqu'un comme casseur, c'est le séparer du mouvement. Mais la frontière entre lycéen mobilisé et personne extérieure est difficile à tracer.</p></div>
+<div><h3>« Violences policières » ou « usage de la force » ?</h3><p>La même action est décrite comme une faute ou comme une mission légale.</p></div>
+<div><h3>« Blocus » ou « blocage » ?</h3><p>Le premier mot est militant, le second juridique.</p></div>
+<div><h3>« Jeunes », « mineurs » ou « enfants » ?</h3><p>Human Rights Watch parle des droits des « enfants » qui manifestent, ce qui met l'accent sur leur vulnérabilité.</p></div>
+<div><h3>« Violences urbaines »</h3><p>Ce terme rapproche le mouvement des émeutes de banlieue et le sépare d'une contestation scolaire.</p></div>
+</div>
+<h2><span class="num">5.3</span>Les médias, acteurs eux aussi</h2>
+<p>Près de 800 étudiants en journalisme ont signé une tribune reprochant à une majorité de médias de traiter davantage les dégâts matériels que les blessés graves. À l'inverse, d'autres commentateurs reprochent aux médias de minimiser les violences des manifestants.</p>
+<p class="todo">À compléter : trouver un article qui défend ce second point de vue, pour équilibrer.</p>
+<div class="box" style="margin-top:32px">
+<h3 style="margin-top:0">Ce que les mots nous apprennent</h3>
+<p style="margin-bottom:0">Le sociologue Pierre Bourdieu montrait que nommer, c'est déjà exercer un pouvoir : imposer son vocabulaire, c'est imposer sa manière de voir le monde. Dans cette controverse, la bataille sur la légitimité des moyens d'action commence par une bataille sur les mots.</p>
+</div>
+<div class="src"><h2>Références du chapitre</h2><ol>
+<li><a href="https://lcp.fr/actualites/blocage-des-lycees-matignon-evoque-des-violences-urbaines-et-denonce-une-manoeuvre-de">LCP, Matignon</a></li>
+<li><a href="https://lcp.fr/actualites/blocages-de-lycees-rien-ne-legitime-la-violence-reagit-emmanuel-macron-442723">LCP, Emmanuel Macron</a></li>
+<li><a href="https://www.amnesty.fr/communiques/amnesty-international-denonce-lusage-disproportionne-de-la-force-contre-les-manifestations-lyceennes/">Amnesty International</a></li>
+<li><a href="https://hrw.org/fr/news/2026/10/14/les-manifestations-des-lyceens-francais-accueillies-par-un-recours-excessif-a-la">Human Rights Watch</a></li>
+<li><a href="https://www.letudiant.fr/etudes/ecoles-specialisees/on-est-scandalises-les-etudiants-en-journalisme-denoncent-le-traitement-mediatique-des-mobilisations.html">L'Étudiant, tribune des étudiants en journalisme</a></li>
+</ol></div>
+<nav aria-label="Chapitres voisins" class="pager"><a class="pv" href="#violences"><span>Précédent</span>4. Zoom : les violences</a><a class="nx" href="#fondements"><span>Suivant</span>6. Les fondements</a></nav>
+</div>
+</section>
+<!-- ============ FONDEMENTS ============ -->
+
+<section class="view" id="fondements">
+<header class="ch"><p class="no">Chapitre 6</p><h1>Les fondements</h1><p class="chapo">La controverse de 2026 n'est pas nouvelle : elle s'appuie sur une longue histoire et sur des questions philosophiques anciennes.</p></header>
+<div class="body">
+<p class="lead">Pour comprendre pourquoi les acteurs ne s'accordent pas sur la légitimité des moyens d'action, il faut savoir d'où viennent leurs arguments. L'histoire montre que les mêmes débats reviennent à chaque mouvement de jeunes. La philosophie et la sociologie donnent les outils pour penser ce qu'est une violence légitime.</p>
+<div class="doors">
+<a href="#histoire"><b><span class="num">6.1</span>Les fondements historiques</b><span>De 1986 à 2026 : les mobilisations de jeunes et leurs violences.</span></a>
+<a href="#philosophie"><b><span class="num">6.2</span>Les fondements philosophiques et sociologiques</b><span>Hobbes, Weber, Arendt, Tilly : qu'est-ce qu'un moyen d'action légitime ?</span></a>
+</div>
+<div class="box" style="margin-top:28px">
+<h3 style="margin-top:0">Synthèse</h3>
+<p>L'histoire montre que le débat sur la proportionnalité de la force et sur les « casseurs » revient à chaque mouvement. La philosophie montre pourquoi il est si difficile à trancher : selon Weber, la légitimité de la violence de l'État dépend elle-même de la reconnaissance des citoyens.</p>
+<p class="todo" style="margin-bottom:0">À compléter : relire et réécrire cette synthèse avec nos mots, une fois les deux parties vérifiées.</p>
+</div>
+<!-- Histoire -->
+<div class="part" id="histoire">
+<h2><span class="num">6.1</span>Les fondements historiques</h2>
+<p class="check"><b>À vérifier.</b> Les éléments ci-dessous sont des repères connus, mais il faut vérifier chaque date et chaque fait dans une source (ouvrages de Robi Morder, presse d'archives, INA) avant de publier, et ajouter les liens.</p>
+<ol class="years">
+<li><span class="y">1969</span><div><h3>Les premières mobilisations lycéennes</h3><p class="todo">À compléter par le groupe.</p></div></li>
+<li><span class="y">1986</span><div><h3>La loi Devaquet</h3><p>Lycéens et étudiants se mobilisent massivement contre un projet de réforme des universités. Dans la nuit du 5 au 6 décembre, l'étudiant Malik Oussekine meurt après avoir été frappé par des policiers à moto. La loi est retirée et l'unité de policiers en cause est dissoute. Ce drame marque durablement la manière d'encadrer les manifestations de jeunes.</p></div></li>
+<li><span class="y">2005</span><div><h3>La loi Fillon</h3><p>Des lycéens manifestent contre une réforme du bac. Lors d'une manifestation à Paris, des groupes s'en prennent violemment à des lycéens pour les voler et les frapper. La sociologue Dominique Pasquier y voit une opposition entre deux jeunesses, celle des filières de relégation et celle des lycées favorisés.</p></div></li>
+<li><span class="y">2010</span><div><h3>Les retraites</h3><p>Les lycéens rejoignent le mouvement contre la réforme des retraites. Blocus, manifestations et premiers débats sur l'usage des lanceurs de balles de défense contre des mineurs.</p></div></li>
+<li><span class="y">2016</span><div><h3>La loi Travail</h3><p>Mobilisation lycéenne contre la réforme du Code du travail. Un lycéen de 15 ans du lycée Bergson, à Paris, est frappé au visage par un policier. Certains lycéens défendent alors la radicalité : selon eux, sans perturbation, personne ne les entend.</p></div></li>
+<li><span class="y">2018</span><div><h3>Parcoursup et Mantes-la-Jolie</h3><p>Les lycéens protestent contre la réforme du bac et Parcoursup. À Mantes-la-Jolie, des images de lycéens interpellés, agenouillés les mains sur la tête, provoquent une vive polémique.</p></div></li>
+<li><span class="y">2019</span><div><h3>Les marches pour le climat</h3><p>Des centaines de milliers de collégiens et lycéens manquent les cours pour réclamer une action contre le réchauffement climatique. Un exemple de mobilisation massive et non violente.</p></div></li>
+<li><span class="y">2026</span><div><h3>Le mouvement des lycées</h3><p>Voir la page <a href="#contexte">Le contexte</a>.</p></div></li>
+</ol>
+<div class="repeat">
+<div class="box">
+<h3 style="margin-top:0">Ce qui se répète</h3>
+<ul>
+<li>Les accusations de manipulation : selon l'historien Robi Morder, blocages, revendications matérielles et accusations d'ingérence extérieure sont des « classiques » des mobilisations lycéennes.</li>
+<li>Le débat sur les « casseurs » et sur la frontière entre manifestants et personnes extérieures.</li>
+<li>La critique de la force employée contre des mineurs.</li>
+</ul>
+</div>
+<div>
+<h3 style="margin-top:0">Ce qui change en 2026</h3>
+<p>L'ampleur, le rôle des réseaux sociaux, la place des lycées des quartiers populaires et l'armement des forces de l'ordre.</p>
+</div>
+</div>
+</div>
+<!-- Philosophie -->
+<div class="part" id="philosophie">
+<h2><span class="num">6.2</span>Les fondements philosophiques et sociologiques</h2>
+<p class="lead">Qui a le droit d'user de la force, et quels moyens sont légitimes pour contester ?</p>
+<div class="author"><div><h3>Thomas Hobbes</h3><span class="work">Léviathan, 1651</span></div><div><p>Sans État, les hommes vivent dans une « guerre de tous contre tous ». Pour en sortir, ils confient la force à un pouvoir commun.</p><p class="app"><b>Appliqué à notre controverse</b>C'est le fondement de la position du gouvernement. L'ordre public protège tout le monde, y compris les élèves qui veulent aller en cours.</p></div></div>
+<div class="author"><div><h3>Max Weber</h3><span class="work">Le Savant et le Politique, 1919</span></div><div><p>L'État moderne revendique avec succès le monopole de la violence physique légitime sur un territoire. Mais ce monopole repose sur une forme de reconnaissance par les citoyens.</p><p class="app"><b>Appliqué à notre controverse</b>La phrase de Weber est souvent citée pour justifier la force de l'État. Elle dit aussi que cette force n'est légitime que si elle est reconnue comme telle. Quand des lycéens et des ONG contestent la proportionnalité de la force, c'est cette reconnaissance qui est en jeu.</p></div></div>
+<div class="author"><div><h3>Hannah Arendt</h3><span class="work">« Sur la violence », dans Du mensonge à la violence, 1972</span></div><div><p>Arendt distingue le pouvoir, qui naît de l'action collective et de l'accord, et la violence, qui n'est qu'un instrument. Pour elle, la violence apparaît quand le pouvoir manque, et elle peut détruire le pouvoir mais jamais le créer.</p><p class="app"><b>Appliqué à notre controverse</b>Une mobilisation tire sa force de son nombre et de son soutien. La violence de manifestants peut lui faire perdre ce soutien ; une répression trop forte peut aussi signaler que le pouvoir manque de légitimité.</p></div></div>
+<div class="author"><div><h3>Henry David Thoreau et John Rawls</h3><span class="work">La désobéissance civile</span></div><div><p>Désobéir publiquement et sans violence à une loi jugée injuste, en acceptant la sanction, pour alerter la majorité. Rawls la juge légitime dans une démocratie à certaines conditions : elle doit être publique, non violente et viser une injustice grave.</p><p class="app"><b>Appliqué à notre controverse</b>Un blocus pacifique, qui laisse passer ceux qui veulent entrer, peut-il être vu comme de la désobéissance civile ? Dès qu'il devient violent, il sort de ce cadre.</p></div></div>
+<div class="author"><div><h3>Charles Tilly</h3><span class="work">Le répertoire d'action collective, 1978</span></div><div><p>Chaque époque et chaque groupe disposent d'un ensemble limité de moyens de protestation connus et jugés utilisables.</p><p class="app"><b>Appliqué à notre controverse</b>Le blocus fait partie du répertoire lycéen depuis des décennies. La question n'est pas seulement « est-ce légal ? », mais aussi « qu'est-ce qui est considéré comme acceptable à notre époque ? ».</p></div></div>
+<div class="author"><div><h3>Caroline Guibet Lafaye</h3><span class="work">« Légitimer, rationaliser, expliquer la violence politique », 2017</span></div><div><p>À partir d'une enquête auprès de militants, la sociologue identifie quatre façons dont ceux qui emploient la violence la justifient. Elle discute aussi la théorie de la « frustration relative », qui explique la violence par l'écart entre ce qu'on attend et ce qu'on obtient.</p><p class="app"><b>Appliqué à notre controverse</b>Cet article aide à comprendre les arguments de ceux qui justifient certaines violences, sans les approuver.</p></div></div>
+<div class="author"><div><h3>Bruno Latour</h3><span class="work">La cartographie des controverses</span></div><div><p>La méthode de notre site : décrire une controverse en suivant tous ses acteurs, sans trancher à leur place. Voir <a href="#demarche">Notre démarche</a>.</p></div></div>
+</div>
+<div class="src"><h2>Références du chapitre</h2><ol>
+<li><a href="https://www.publicsenat.fr/actualites/politique/blocus-des-lycees-une-fois-sorti-du-tube-le-dentifrice-ne-rentre-plus">Public Sénat, Robi Morder</a></li>
+<li><a href="https://www.cafepedagogique.net/?p=47520">Café pédagogique, Dominique Pasquier</a></li>
+<li><a href="https://reporterre.net/Des-lyceens-contre-les-violences-policieres-Le-blocus-est-notre-seul-moyen-d">Reporterre, lycée Bergson</a></li>
+<li><a href="https://www.laculturegenerale.com/?p=5345">La Culture Générale, Weber</a></li>
+<li><a href="https://www.digischool.fr/cours/l-etat-peut-il-user-moralement-de-la-violence-2gwx">Digischool, l'État et la violence</a></li>
+<li><a href="https://www.universalis.fr/encyclopedie/violence-philosophie/2-legitimite-de-la-violence/">Universalis, Hobbes</a></li>
+<li><a href="https://www.schoolmouv.fr/cours/l-evolution-des-formes-de-l-action-collective/">Schoolmouv, Tilly</a></li>
+<li><a href="https://erudit.org/fr/revues/socsoc/2017-v49-n1-socsoc03347/1042817ar.pdf">Érudit, Guibet Lafaye</a></li>
+</ol></div>
+<nav aria-label="Chapitres voisins" class="pager"><a class="pv" href="#mots"><span>Précédent</span>5. La bataille des mots</a><a class="nx" href="#acteurs"><span>Suivant</span>7. Les acteurs</a></nav>
+</div>
+</section>
+<!-- ============ ACTEURS ============ -->
+
+<section class="view" id="acteurs">
+<header class="ch"><p class="no">Chapitre 7</p><h1>Les acteurs</h1><p class="chapo">Sept acteurs, sept façons de répondre à la question. Chacun est présenté avec le même sérieux et la même structure.</p></header>
+<div class="body">
+<figure><figcaption class="cap"><b>Tableau 4.</b> Synthèse des positions. Chaque acteur renvoie à sa fiche détaillée ci-dessous.</figcaption>
+<div class="tbl"><table class="stack syn"><thead><tr><th>Acteur</th><th>Sur les moyens des manifestants</th><th>Sur la force employée par l'État</th></tr></thead><tbody><tr><td><a href="#gouvernement">Le gouvernement</a></td><td>Revendications entendues, mais aucune violence n'est légitime ; Matignon parle de « violences urbaines ».</td><td>Intervention avec fermeté et proportionnalité, sous le contrôle de la hiérarchie et de la justice.</td></tr><tr><td><a href="#medias">Les médias</a></td><td>Une tribune de près de 800 étudiants en journalisme leur reproche de privilégier les dégâts matériels.</td><td>D'autres commentateurs leur reprochent de minimiser les violences des manifestants.</td></tr><tr><td><a href="#chercheurs">Chercheurs et historiens</a></td><td>Une jeunesse politisée autrement, un mouvement parti « du bas ».</td><td>Brutalisation du maintien de l'ordre depuis 2016, selon Fillieule et Jobard.</td></tr><tr><td><a href="#partis">Les partis politiques</a></td><td>LFI : mobilisation spontanée. LR et RN : mouvement attisé par LFI.</td><td>LFI dénonce la répression.</td></tr><tr><td><a href="#juristes-ong">Juristes, ONG et Défenseur des droits</a></td><td>Pas de droit de grève ; blocus pénalement réprimable mais rarement poursuivi ; violences inacceptables.</td><td>Force nécessaire et proportionnée ; vigilance renforcée face aux mineurs.</td></tr><tr><td><a href="#forces-ordre">Les forces de l'ordre</a></td><td>Elles font face à des tirs de mortiers, des incendies et des agressions.</td><td>Elles appliquent le cadre légal dans des situations difficiles.</td></tr><tr><td><a href="#lyceens">Lycéens, enseignants et proviseurs</a></td><td>Blocus légitime pour les organisations lycéennes ; personnels de direction éprouvés par les violences.</td><td>Violences policières dénoncées par les organisations lycéennes et le SNES-FSU.</td></tr></tbody></table></div></figure>
+<p class="todo" style="margin-top:24px">À compléter : dans chaque fiche, la rubrique « Ce qu'il nous a dit » avec une citation de notre entretien, si nous en avons réalisé un.</p>
+<article class="fiche" id="gouvernement">
+<h2><span class="num">7.1</span>Le gouvernement</h2>
+<p class="qui"><strong class="ui">Qui ?</strong> Le Premier ministre, le ministre de l'Intérieur, le ministre de l'Éducation nationale et le président de la République.</p>
+<div class="pos">
+<div class="m"><b>Sur les moyens des manifestants</b><p>Les revendications sont entendues, mais aucune violence n'est légitime. Pour Matignon, le mouvement a basculé dans les « violences urbaines ».</p></div>
+<div class="f"><b>Sur les forces de l'ordre</b><p>Elles interviennent avec fermeté, mais avec proportionnalité et sous le contrôle de leur hiérarchie et de la justice.</p></div>
+</div>
+<dl class="kv"><dt>Arguments</dt><dd>Protéger les élèves, les personnels et les bâtiments ; garantir l'accès aux cours ; faire respecter la loi.</dd><dt>Raisons profondes</dt><dd>La responsabilité de l'ordre public ; la crainte d'un embrasement ; un enjeu politique face à l'opposition.</dd></dl>
+<blockquote>« Dans une démocratie tous les débats sont légitimes, la violence, elle, ne l'est jamais. »<cite>Emmanuel Macron, 30 septembre 2026</cite></blockquote>
+</article>
+<article class="fiche" id="medias">
+<h2><span class="num">7.2</span>Les médias</h2>
+<p class="qui"><strong class="ui">Qui ?</strong> Les rédactions (presse nationale et régionale, radios, chaînes d'information) et les étudiants en journalisme qui ont pris position.</p>
+<div class="pos">
+<div class="m"><b>Sur le traitement des manifestants</b><p>Près de 800 étudiants en journalisme ont signé une tribune reprochant à une majorité de médias de traiter davantage les dégâts matériels que les blessés graves.</p></div>
+<div class="f"><b>Sur le traitement des forces de l'ordre</b><p>D'autres commentateurs reprochent au contraire aux médias de minimiser les violences des manifestants.</p></div>
+</div>
+<dl class="kv"><dt>Arguments</dt><dd>Le choix des mots et des images « cadre » la manière de voir les faits : voir <a href="#mots">La bataille des mots</a>.</dd><dt>Raisons profondes</dt><dd><span class="todo">À compléter avec nos lectures et l'entretien d'un journaliste.</span></dd></dl>
+</article>
+<article class="fiche" id="chercheurs">
+<h2><span class="num">7.3</span>Chercheurs et historiens</h2>
+<p class="qui"><strong class="ui">Qui ?</strong> L'historien Robi Morder, spécialiste des mouvements lycéens ; les sociologues Anne Muxel, Valérie Becquet et Ulysse Rabaté ; Olivier Fillieule et Fabien Jobard, spécialistes du maintien de l'ordre ; Isabelle Sommier, auditionnée par l'Assemblée nationale en 2023 sur la violence politique.</p>
+<div class="pos">
+<div class="m"><b>Sur les moyens des manifestants</b><p>Les jeunes ne sont pas dépolitisés, ils s'engagent autrement (Muxel). La dynamique est partie « du bas » (Becquet). Les accusations de manipulation sont un « classique » des mouvements lycéens (Morder).</p></div>
+<div class="f"><b>Sur les forces de l'ordre</b><p>Fillieule et Jobard décrivent une brutalisation du maintien de l'ordre depuis 2016, qui contribue à l'escalade. Dans un entretien à Politis, Robi Morder juge le dispositif sécuritaire disproportionné.</p></div>
+</div>
+<dl class="kv"><dt>Arguments</dt><dd>Replacer 2026 dans une histoire longue et dans des données : baromètres, enquêtes, comparaisons avec les mouvements passés.</dd><dt>Raisons profondes</dt><dd>Comprendre plutôt que juger. Certains auteurs sont toutefois critiques envers l'État : leur orientation est indiquée dans la <a href="#bibliographie">bibliographie</a>.</dd></dl>
+</article>
+<article class="fiche" id="partis">
+<h2><span class="num">7.4</span>Les partis politiques</h2>
+<p class="qui"><strong class="ui">Qui ?</strong> La majorité présidentielle, La France insoumise, Les Républicains, le Rassemblement national.</p>
+<ul class="plist">
+<li><strong>La France insoumise</strong> parle d'une mobilisation « spontanée » et dénonce la répression ; le maire LFI de Saint-Denis estime que la violence peut être légitime, même s'il vaut mieux l'éviter.</li>
+<li><strong>Les Républicains</strong> : Bruno Retailleau accuse LFI d'organiser l'insurrection et suggère de dissoudre le parti.</li>
+<li><strong>Le Rassemblement national</strong> : Marine Le Pen accuse LFI d'attiser la mobilisation et estime qu'il ne s'agit plus de contestations lycéennes.</li>
+<li><strong>La majorité</strong> : voir la fiche <a href="#gouvernement">du gouvernement</a>.</li>
+</ul>
+<dl class="kv" style="margin-top:16px"><dt>Raisons profondes</dt><dd>Chaque parti lit la violence selon son camp ; le mouvement intervient à l'approche de l'élection présidentielle.</dd></dl>
+</article>
+<article class="fiche" id="juristes-ong">
+<h2><span class="num">7.5</span>Juristes, ONG et Défenseur des droits</h2>
+<h3 class="sub">Les juristes</h3>
+<p class="qui"><strong class="ui">Qui ?</strong> Avocats, universitaires en droit, Syndicat des avocats de France.</p>
+<div class="pos">
+<div class="m"><b>Sur les moyens des manifestants</b><p>Les lycéens n'ont pas de droit de grève. Le blocus peut relever du délit d'intrusion (art. 431-22 du Code pénal), mais à la connaissance du Club des juristes, ces sanctions n'ont jamais été appliquées à des lycéens pour un simple blocage. Les violences et dégradations relèvent du droit pénal commun.</p></div>
+<div class="f"><b>Sur les forces de l'ordre</b><p>Le Syndicat des avocats de France dénonce des méthodes « disproportionnées » ; le droit impose la nécessité et la proportionnalité de la force.</p></div>
+</div>
+<dl class="kv"><dt>Arguments</dt><dd>L'écart entre ce que dit la loi et ce qui se fait en pratique ; la place particulière des mineurs en droit.</dd><dt>Raisons profondes</dt><dd>L'attachement à l'État de droit, qui s'applique aux manifestants comme aux forces de l'ordre.</dd></dl>
+<h3 class="sub">Les ONG et le Défenseur des droits</h3>
+<p class="qui"><strong class="ui">Qui ?</strong> Amnesty International, Human Rights Watch, la Ligue des droits de l'Homme, et le Défenseur des droits, autorité indépendante chargée de contrôler la déontologie des forces de l'ordre.</p>
+<div class="pos">
+<div class="m"><b>Sur les moyens des manifestants</b><p>Les violences de certains manifestants ne sont pas acceptables.</p></div>
+<div class="f"><b>Sur les forces de l'ordre</b><p>Même face à ces violences, la force doit rester proportionnée. Face à des mineurs, une vigilance renforcée s'impose.</p></div>
+</div>
+<dl class="kv"><dt>Arguments</dt><dd>Les droits de l'enfant, protégés par la Convention internationale des droits de l'enfant ; le droit de manifester ; des blessures graves (œil, visage).</dd><dt>Raisons profondes</dt><dd>La défense des libertés fondamentales et des plus vulnérables.</dd><dt>Demande</dt><dd>Des enquêtes indépendantes et impartiales sur toute allégation de recours excessif à la force (Amnesty).</dd></dl>
+</article>
+<article class="fiche" id="forces-ordre">
+<h2><span class="num">7.6</span>Les forces de l'ordre</h2>
+<p class="qui"><strong class="ui">Qui ?</strong> Policiers, gendarmes, leurs syndicats et leur hiérarchie.</p>
+<div class="pos">
+<div class="m"><b>Sur les moyens des manifestants</b><p>Les forces de l'ordre font face à des tirs de mortiers, des incendies et des agressions ; plus de 300 policiers et gendarmes ont été blessés au 1er octobre.</p></div>
+<div class="f"><b>Sur leur propre action</b><p>Elles appliquent les ordres et le cadre légal, dans des situations difficiles où il faut distinguer lycéens et « fauteurs de troubles ».</p></div>
+</div>
+<dl class="kv"><dt>Arguments</dt><dd>Rétablir l'accès aux établissements ; se protéger ; protéger les élèves qui veulent aller en cours.</dd><dt>Raisons profondes</dt><dd>La sécurité des agents ; le sentiment d'être mis en cause injustement.</dd><dt>Voix interne et nuancée</dt><dd>Le commissaire divisionnaire honoraire Julien Sapori propose des pistes de désescalade, à commencer par l'arrêt des grenades de désencerclement.</dd></dl>
+<p class="todo">À compléter : la position d'un syndicat de police (communiqué ou entretien).</p>
+</article>
+<article class="fiche" id="lyceens">
+<h2><span class="num">7.7</span>Lycéens, enseignants et proviseurs</h2>
+<h3 class="sub">Les organisations lycéennes</h3>
+<p class="qui"><strong class="ui">Qui ?</strong> L'Union syndicale lycéenne (USL) et les autres organisations représentant les lycéens.</p>
+<div class="pos">
+<div class="m"><b>Sur les moyens des manifestants</b><p>Le blocus est un moyen légitime de se faire entendre. Les organisations condamnent les violences tout en appelant à poursuivre la mobilisation.</p></div>
+<div class="f"><b>Sur les forces de l'ordre</b><p>Elles dénoncent des violences policières contre des mineurs.</p></div>
+</div>
+<dl class="kv"><dt>Arguments</dt><dd>Les revendications sont concrètes (professeurs, moyens, conditions d'étude) ; la majorité des blocages se déroulent sans incident ; les autres moyens n'ont pas été entendus.</dd><dt>Raisons profondes</dt><dd>Défendre la parole des lycéens ; ne pas laisser les violences décrédibiliser le mouvement.</dd></dl>
+<blockquote>« Nous nous mobilisons pour avoir des professeurs remplacés, pour une augmentation des moyens. »<cite>Union syndicale lycéenne, septembre 2026</cite></blockquote>
+<h3 class="sub">La communauté éducative</h3>
+<p class="qui"><strong class="ui">Qui ?</strong> Proviseurs, enseignants, CPE, syndicats enseignants, parents.</p>
+<div class="pos">
+<div class="m"><b>Sur les moyens des manifestants</b><p>Beaucoup d'enseignants soutiennent les revendications, mais les personnels de direction sont épuisés : menaces, agressions, établissements dégradés. Certains proviseurs envisagent de quitter leurs fonctions.</p></div>
+<div class="f"><b>Sur les forces de l'ordre</b><p>Le SNES-FSU, premier syndicat du secondaire, dénonce des charges contre des élèves alors que les blocus étaient levés.</p></div>
+</div>
+<dl class="kv"><dt>Arguments</dt><dd>La sécurité dans les établissements ; la continuité des cours ; l'écoute des élèves.</dd><dt>Raisons profondes</dt><dd>Une position partagée entre la défense des élèves et la protection des personnels.</dd></dl>
+<blockquote>« Parfois, ce ne sont pas nos élèves. »<cite>Enseignants interrogés par Sud Radio</cite></blockquote>
+</article>
+<div class="src"><h2>Références du chapitre</h2><ol>
+<li><a href="https://lcp.fr/actualites/blocages-de-lycees-rien-ne-legitime-la-violence-reagit-emmanuel-macron-442723">LCP, Emmanuel Macron</a></li>
+<li><a href="https://lcp.fr/actualites/blocage-des-lycees-matignon-evoque-des-violences-urbaines-et-denonce-une-manoeuvre-de">LCP, Matignon et LFI</a></li>
+<li><a href="https://www.brut.media/fr/articles/blocages-des-lycees-le-ministre-de-l-interieur-refute-toute-intervention-disproportionnee">Brut, ministre de l'Intérieur</a></li>
+<li><a href="https://www.lagazettefrance.fr/article/blocus-des-lycees-la-mobilisation-se-poursuit-des-tensions-dans-plusieurs-villes">La Gazette France, USL</a></li>
+<li><a href="https://www.letudiant.fr/lycee/blocus-des-lycees-les-syndicats-lyceens-appellent-a-poursuivre-la-mobilisation.html">L'Étudiant, syndicats lycéens</a></li>
+<li><a href="https://www.dhnet.be/dernieres-depeches/2026/10/01/blocage-des-lycees-matignon-condamne-des-violences-urbaines-et-incrimine-lfi-G63VXBGCRZGI7PG73CKDVHFV5Q/">Dhnet / AFP, policiers blessés</a></li>
+<li><a href="https://www.actu-juridique.fr/justice/police-justice/blocus-des-lycees-comment-desamorcer-une-escalade-inedite-de-la-violence/">Actu-Juridique, Julien Sapori</a></li>
+<li><a href="https://www.amnesty.fr/communiques/amnesty-international-denonce-lusage-disproportionne-de-la-force-contre-les-manifestations-lyceennes/">Amnesty International</a></li>
+<li><a href="https://www.pass-education.fr/impact/officiel/mobilisations-lyceennes-le-defenseur-des-droits-surveille-les-interven/">Pass Éducation, Défenseur des droits</a></li>
+<li><a href="https://www.leclubdesjuristes.com/politique/louis-boyard-peut-il-legalement-appeler-au-blocage-des-universites-et-lycees-846/">Club des juristes</a></li>
+<li><a href="https://www.sudradio.fr/sud-radio/blocus-des-lycees-le-syndicat-des-avocats-denonce-les-methodes-de-la-police">Sud Radio, avocats</a></li>
+<li><a href="https://www.letudiant.fr/educpros/actualite/on-n-a-pas-signe-pour-ca-les-personnels-de-direction-eprouves-par-les-violences-dans-les-lycees.html">L'Étudiant, proviseurs</a></li>
+<li><a href="https://www.snes.edu/?p=204102">SNES-FSU</a></li>
+<li><a href="https://www.sudradio.fr/societe/mouvement-lyceen-parfois-ce-ne-sont-pas-nos-eleves">Sud Radio, enseignants</a></li>
+<li><a href="https://www.publicsenat.fr/actualites/politique/colere-lyceenne-bruno-retailleau-suggere-de-dissoudre-lfi-est-ce-possible">Public Sénat, Bruno Retailleau</a></li>
+<li><a href="https://fr.euronews.com/2026/10/01/blocages-des-lycees-violences-incendies-et-affrontements-lecornu-accuse-lfi-et-lultra-gauc">Euronews, Marine Le Pen</a></li>
+<li><a href="https://www.politis.fr/articles/2026/10/entretien-robi-morder-mobilisation-lyceenne-le-dispositif-securitaire-est-totalement-disproportionne/">Politis, entretien avec Robi Morder</a></li>
+<li><a href="https://www.letudiant.fr/etudes/ecoles-specialisees/on-est-scandalises-les-etudiants-en-journalisme-denoncent-le-traitement-mediatique-des-mobilisations.html">L'Étudiant, tribune des étudiants en journalisme</a></li>
+</ol></div>
+<nav aria-label="Chapitres voisins" class="pager"><a class="pv" href="#fondements"><span>Précédent</span>6. Les fondements</a><a class="nx" href="#cas"><span>Suivant</span>8. Cas concrets</a></nav>
+</div>
+</section>
+<!-- ============ CAS ============ -->
+
+<section class="view" id="cas">
+<header class="ch"><p class="no">Chapitre 8</p><h1>Cas concrets</h1><p class="chapo">Trois situations réelles, analysées avec les outils de la théorie.</p></header>
+<div class="body">
+<p class="check" style="margin-top:32px"><b>À vérifier.</b> Pour chaque cas, relire les articles d'origine et compléter avec au moins une deuxième source d'une orientation différente. Mettre à jour le statut si une enquête a avancé.</p>
+<article class="cas">
+<h2><span class="num">8.1</span>L'incendie du lycée Nelson-Mandela, Nantes</h2>
+<span class="tag t-run">Statut : enquête en cours</span>
+<div class="cas-g">
+<div><h3>Les faits</h3><p>Début octobre 2026, le lycée Nelson-Mandela de Nantes, qui accueille 1 500 élèves, est partiellement incendié en marge du mouvement. Deux lycéens de l'établissement sont arrêtés. Le lycée rouvre le 16 novembre, en présence du ministre de l'Éducation nationale et de forces de l'ordre.</p></div>
+<div><h3>Les versions</h3><ul>
+<li>Le ministre de l'Éducation refuse de réduire l'incendie aux deux lycéens arrêtés et parle d'« un mouvement de foule qui a dérapé ».</li>
+<li>Le gouvernement en fait un symbole des violences et annonce une judiciarisation systématique des actes visant les personnels et les établissements.</li>
+<li>Un responsable syndical des chefs d'établissement estime que ces violences finissent par desservir le mouvement lycéen.</li>
+</ul></div>
+</div>
+<div class="ana"><h3 style="margin-top:0">L'analyse</h3><p>Avec Arendt, on peut se demander si cette violence a renforcé ou affaibli le mouvement : en détruisant un lieu commun, elle risque de lui faire perdre le soutien dont il tire son pouvoir. Le cas montre aussi la difficulté à attribuer une violence collective à des individus.</p></div>
+</article>
+<article class="cas">
+<h2><span class="num">8.2</span>Un lycéen blessé à l'œil, Tours</h2>
+<span class="tag t-chk">Statut : à vérifier</span>
+<div class="cas-g">
+<div><h3>Les faits</h3><p>Le 30 septembre 2026, un lycéen est grièvement blessé à l'œil lors du blocus de son lycée à Tours. Des images diffusées par France Info le montrent au sol.</p><p class="todo">À vérifier : une enquête a-t-elle été ouverte ?</p></div>
+<div><h3>Les versions</h3><ul>
+<li>Amnesty International cite ce cas et rappelle que l'usage de la force doit rester proportionné, surtout face à des mineurs. L'ONG demande que les tirs de LBD contre des manifestants lycéens cessent.</li>
+<li>Le ministre de l'Intérieur réfute toute intervention disproportionnée : les forces de l'ordre interviennent pour faire cesser les violences, sous le contrôle de leur hiérarchie.</li>
+<li><span class="todo">À compléter : la version des forces de l'ordre sur ce cas précis, si elle a été rendue publique.</span></li>
+</ul></div>
+</div>
+<div class="ana"><h3 style="margin-top:0">L'analyse</h3><p>C'est la question de Weber : la violence de l'État est légitime si elle est reconnue comme telle. Une blessure grave sur un mineur fragilise cette reconnaissance. Le droit apporte un critère : la force doit être nécessaire et proportionnée à la menace.</p></div>
+</article>
+<article class="cas">
+<h2><span class="num">8.3</span>Dix-sept mineurs au dépôt de Bobigny</h2>
+<span class="tag t-ok">Statut : avéré (saisine du Défenseur des droits)</span>
+<div class="cas-g">
+<div><h3>Les faits</h3><p>Pendant le mouvement, 17 mineurs passent une nuit au dépôt du tribunal de Bobigny. Le président du département de Seine-Saint-Denis saisit le Défenseur des droits.</p></div>
+<div><h3>Les versions</h3><ul>
+<li>Le Défenseur des droits exprime sa « plus vive préoccupation » pour le respect des droits de l'enfant. Il indique avoir reçu 55 saisines depuis le début du mouvement, dont 21 concernant des mineurs.</li>
+<li>Le gouvernement défend la nécessité de répondre aux violences par la justice.</li>
+<li><span class="todo">À compléter : la position du parquet ou du ministère de la Justice sur ce cas.</span></li>
+</ul></div>
+</div>
+<div class="ana"><h3 style="margin-top:0">L'analyse</h3><p>Ce cas pose la question de la minorité : faut-il traiter un lycéen de 15 ans interpellé comme un adulte ? Plus de 4 400 mineurs ont été placés en garde à vue en deux semaines : la réponse judiciaire de masse est-elle adaptée à des élèves ?</p></div>
+</article>
+<div class="src"><h2>Références du chapitre</h2><ol>
+<li><a href="https://www.dhnet.be/dernieres-depeches/2026/11/16/contestation-de-la-jeunesse-le-gouvernement-durcit-le-ton-face-aux-violences-B52IKJDFPBCHBKZFWFBI2SQ2SM/">Dhnet / AFP, lycée Mandela</a></li>
+<li><a href="https://www.dhnet.be/dernieres-depeches/2026/11/13/on-est-exsangues-les-proviseurs-appeles-a-se-mobiliser-face-aux-violences-SNXVSG5UMNC53JXPEDN2ISNB24/">Dhnet / AFP, proviseurs</a></li>
+<li><a href="https://www.amnesty.fr/actualites/france-mouvement-lyceens-blocus-lycees-point-sur-la-situation/">Amnesty International, Tours</a></li>
+<li><a href="https://www.amnesty.fr/communiques/amnesty-international-denonce-lusage-disproportionne-de-la-force-contre-les-manifestations-lyceennes/">Amnesty International, LBD</a></li>
+<li><a href="https://www.brut.media/fr/articles/blocages-des-lycees-le-ministre-de-l-interieur-refute-toute-intervention-disproportionnee">Brut, ministre de l'Intérieur</a></li>
+<li><a href="https://www.linfodurable.fr/mineurs-detenus-au-depot-de-bobigny-le-defenseur-des-droits-exprime-sa-plus-vive-preoccupation">L'Info durable, Bobigny</a></li>
+<li><a href="https://www.justice.gouv.fr/sites/default/files/2026-11/etude_mouvement_lyceen_2026.pdf">Ministère de la Justice</a></li>
+</ol></div>
+<nav aria-label="Chapitres voisins" class="pager"><a class="pv" href="#acteurs"><span>Précédent</span>7. Les acteurs</a><a class="nx" href="#paroles"><span>Suivant</span>9. Paroles d'acteurs</a></nav>
+</div>
+</section>
+<!-- ============ PAROLES ============ -->
+
+<section class="view" id="paroles">
+<header class="ch"><p class="no">Chapitre 9</p><h1>Paroles d'acteurs</h1><p class="chapo">Au-delà de la presse : ce que nous ont dit les acteurs que nous avons rencontrés.</p></header>
+<div class="body">
+<p class="todo" style="margin-top:32px"><b>À compléter entièrement.</b> Cette page repose sur nos propres entretiens. Rien n'y est rédigé à l'avance : ce sont nos enquêtes qui la remplissent.</p>
+<h2><span class="num">9.1</span>Notre enquête</h2>
+<p>Pour compléter notre revue de presse, nous avons interrogé <mark class="todo">nombre</mark> personnes entre <mark class="todo">date</mark> et <mark class="todo">date</mark> : <mark class="todo">liste des fonctions</mark>. Nous avons posé les mêmes questions à chacune, pour pouvoir comparer leurs réponses. Les personnes mineures sont anonymisées.</p>
+<h2><span class="num">9.2</span>Les questions posées à chacun</h2>
+<ol class="qs">
+<li>Comment avez-vous vécu ou observé le mouvement lycéen de cet automne ?</li>
+<li>Selon vous, pourquoi les jeunes se mobilisent-ils ?</li>
+<li>Quels moyens d'action vous semblent acceptables ? Lesquels ne le sont pas ?</li>
+<li>Selon vous, d'où viennent les violences constatées ?</li>
+<li>L'usage de la force par la police vous a-t-il semblé adapté ? Dans quels cas oui, dans quels cas non ?</li>
+<li>Le fait que les manifestants soient mineurs change-t-il quelque chose ?</li>
+<li>Les mots employés par les médias et les politiques vous semblent-ils justes ?</li>
+<li>Que faudrait-il pour éviter ces violences à l'avenir ?</li>
+</ol>
+<p class="mute ui" style="font-size:15px">À ces huit questions s'ajoutent deux ou trois questions propres à chaque acteur.</p>
+<div class="grid" style="--m:340px;margin-top:16px">
+<div>
+<h2><span class="num">9.3</span>Fiche type d'un entretien</h2>
+<ul class="model">
+<li><strong>Qui :</strong> fonction, et nom seulement si la personne est d'accord.</li>
+<li><strong>Date et forme :</strong> en personne, par téléphone ou en visio.</li>
+<li><strong>Sa position</strong> en cinq lignes.</li>
+<li><strong>Trois ou quatre citations clés.</strong></li>
+<li><strong>Ce que l'entretien nous a appris</strong> par rapport à la presse : une nuance, une contradiction, un point de vue absent des médias.</li>
+</ul>
+</div>
+<div>
+<h2><span class="num">9.4</span>Personnes à interroger</h2>
+<p class="cap"><b>Tableau 5.</b> Profils à contacter, au moins un par acteur.</p><div class="tbl"><table class="stack">
+<thead><tr><th>Acteur</th><th>Profil à contacter</th></tr></thead>
+<tbody>
+<tr><td>Lycéens</td><td>Un élève qui a participé aux blocus, un autre qui était contre, un membre d'un syndicat lycéen</td></tr>
+<tr><td>Communauté éducative</td><td>Un professeur, un CPE ou un proviseur</td></tr>
+<tr><td>Forces de l'ordre</td><td>Un policier ou un gendarme, ou un représentant syndical</td></tr>
+<tr><td>Droit</td><td>Un avocat ou un enseignant-chercheur en droit</td></tr>
+<tr><td>Défense des droits</td><td>Le groupe local d'Amnesty ou de la LDH</td></tr>
+<tr><td>Politique</td><td>Un élu local</td></tr>
+<tr><td>Médias et recherche</td><td>Un journaliste de presse régionale, quelqu'un de l'ESJ Lille, un sociologue</td></tr>
+</tbody>
+</table></div>
+</div>
+</div>
+<h2><span class="num">9.5</span>Synthèse des entretiens</h2>
+<p class="todo">À écrire à la fin : les points sur lesquels les personnes interrogées s'accordent, ceux sur lesquels elles s'opposent, et ce que les entretiens ajoutent à notre cartographie.</p>
+<p class="box ui" style="font-size:15px;margin-top:24px"><strong>Rappel :</strong> demander l'accord pour enregistrer et pour publier. Pour un mineur, il faut l'autorisation écrite d'un parent pour diffuser sa parole ou sa voix ; le plus simple est de l'anonymiser et de ne pas publier l'audio.</p>
+<nav aria-label="Chapitres voisins" class="pager"><a class="pv" href="#cas"><span>Précédent</span>8. Cas concrets</a><a class="nx" href="#incertitudes"><span>Suivant</span>10. Zones d'incertitude</a></nav>
+</div>
+</section>
+<!-- ============ INCERTITUDES ============ -->
+
+<section class="view" id="incertitudes">
+<header class="ch"><p class="no">Chapitre 10</p><h1>Zones d'incertitude</h1><p class="chapo">Ce que la controverse laisse ouvert, et les pistes que proposent les acteurs.</p></header>
+<div class="body">
+<h2><span class="num">10.1</span>Les questions qui restent ouvertes</h2>
+<ul class="open">
+<li><h3>Qui sont vraiment les auteurs des violences ?</h3><p>Lycéens mobilisés, jeunes extérieurs aux établissements, militants organisés ? Les témoignages divergent, et les données judiciaires ne sont pas encore complètes.</p></li>
+<li><h3>Mouvement spontané ou instrumentalisé ?</h3><p>Le gouvernement, LR et le RN accusent LFI ; les organisations lycéennes et plusieurs chercheurs décrivent une dynamique partie « du bas ».</p></li>
+<li><h3>Où passe la proportionnalité face à des mineurs ?</h3><p>Le droit fixe un principe, mais son application à chaque situation reste débattue. Plusieurs enquêtes sont en cours.</p></li>
+<li><h3>Le blocus est-il un moyen légitime ?</h3><p>Illégal selon une lecture stricte du Code pénal, toléré en pratique, défendu comme action politique par les lycéens.</p></li>
+<li><h3>La violence « marche »-t-elle ?</h3><p>Pour certains lycéens, sans perturbation, personne ne les écoute. Pour d'autres acteurs, et pour Hannah Arendt, la violence fait perdre au mouvement le soutien dont il tire sa force.</p></li>
+</ul>
+<div class="grid" style="--m:340px;margin-top:8px">
+<div>
+<h2><span class="num">10.2</span>Les points d'accord</h2>
+<p>Malgré leurs désaccords, presque tous les acteurs s'accordent sur trois points :</p>
+<ul class="agree">
+<li>Les violences contre les personnes (élèves, personnels, policiers) sont inacceptables.</li>
+<li>Les revendications sur les conditions d'étude sont au moins en partie fondées : même de jeunes militants de la majorité l'ont reconnu.</li>
+<li>Les mineurs méritent une attention particulière, même si chacun en tire des conclusions différentes.</li>
+</ul>
+</div>
+<div>
+<h2><span class="num">10.3</span>Ce que la cartographie nous a appris</h2>
+<p class="todo">À compléter par le groupe : ce qui nous a surpris, ce que la confrontation des points de vue a fait apparaître, et pourquoi la frontière entre moyens légitimes et illégitimes dépend autant des mots, du droit et du contexte que des faits.</p>
+</div>
+</div>
+<h2><span class="num">10.4</span>Les pistes proposées par les acteurs</h2>
+<p class="mute ui" style="font-size:15px">Ce sont des propositions d'acteurs, pas notre avis.</p>
+<div class="paths">
+<div><h3>Le dialogue</h3><p>Le ministère a ouvert une plateforme de concertation et réuni les instances lycéennes ; les organisations lycéennes demandent un travail de fond.</p></div>
+<div><h3>La désescalade</h3><p>Amnesty International et l'ancien commissaire Julien Sapori proposent de privilégier la désescalade et de renoncer à certaines armes, comme les grenades de désencerclement.</p></div>
+<div><h3>La fermeté judiciaire</h3><p>Le gouvernement a annoncé une judiciarisation systématique des actes visant les personnels de l'Éducation nationale.</p></div>
+</div>
+<div class="src"><h2>Références du chapitre</h2><ol>
+<li><a href="https://www.letudiant.fr/lycee/mobilisation-lyceenne-les-syndicats-partages-face-aux-reponses-du-ministere.html">L'Étudiant, ministre et syndicats</a></li>
+<li><a href="https://www.lyonmag.com/article/154264/cours-a-distance-matraque-de-pres">Lyon Mag, jeunes macronistes</a></li>
+<li><a href="https://www.amnesty.fr/communiques/amnesty-international-denonce-lusage-disproportionne-de-la-force-contre-les-manifestations-lyceennes/">Amnesty International</a></li>
+<li><a href="https://www.actu-juridique.fr/justice/police-justice/blocus-des-lycees-comment-desamorcer-une-escalade-inedite-de-la-violence/">Actu-Juridique</a></li>
+<li><a href="https://www.dhnet.be/dernieres-depeches/2026/11/13/on-est-exsangues-les-proviseurs-appeles-a-se-mobiliser-face-aux-violences-SNXVSG5UMNC53JXPEDN2ISNB24/">Dhnet / AFP, judiciarisation</a></li>
+</ol></div>
+<nav aria-label="Chapitres voisins" class="pager"><a class="pv" href="#paroles"><span>Précédent</span>9. Paroles d'acteurs</a><a class="nx" href="#bibliographie"><span>Suivant</span>Bibliographie et sitographie</a></nav>
+</div>
+</section>
+<!-- ============ BIBLIOGRAPHIE ============ -->
+
+<section class="view" id="bibliographie">
+<header class="ch"><p class="no">Références</p><h1>Bibliographie et sitographie</h1><p class="chapo">Toutes nos sources, classées par type, avec l'orientation de chacune.</p></header>
+<div class="body">
+<p class="check" style="margin-top:32px"><b>À vérifier.</b> Compléter les noms d'auteurs des articles de presse en ouvrant chaque lien, et ajouter les sources de nos entretiens.</p>
+<div aria-label="Légende des orientations" class="legend">
+<span><i class="k k-inst">Institution</i>position officielle</span>
+<span><i class="k k-eng">Engagé</i>source qui défend une cause</span>
+<span><i class="k k-pre">Presse</i>information générale</span>
+<span><i class="k k-rech">Recherche</i>travail universitaire</span>
+<span><i class="k k-jur">Juridique</i>analyse du droit</span>
+</div>
+<details class="cat" open=""><summary>Ouvrages</summary><ul class="bib">
+<li><i class="k k-rech">Recherche</i>FILLIEULE Olivier, JOBARD Fabien, <cite>Politiques du désordre. La police des manifestations en France</cite>, Seuil, 2020 ; nouvelle édition Points, 2026.<span class="c">Thèse d'une brutalisation du maintien de l'ordre ; auteurs critiques envers l'État.</span></li>
+<li><i class="k k-rech">Recherche</i>MUXEL Anne, <cite>L'expérience politique des jeunes</cite>, Presses de Sciences Po.<span class="c">Les jeunes ne sont pas dépolitisés, ils s'engagent autrement.</span></li>
+<li><i class="k k-rech">Recherche</i>MUXEL Anne, FOUCAULT Martial, <cite>Une jeunesse engagée</cite>, Presses de Sciences Po, 2022.</li>
+<li><i class="k k-rech">Recherche</i>MUXEL Anne, GALLAND Olivier, <cite>La tentation radicale</cite>, PUF, 2018.<span class="c">Enquête auprès de 7 000 lycéens ; méthode discutée.</span></li>
+<li><i class="k k-rech">Recherche</i>TILLY Charles, <cite>From Mobilization to Revolution</cite>, 1978.<span class="c">La notion de répertoire d'action collective.</span></li>
+<li><i class="k k-rech">Recherche</i>WEBER Max, <cite>Le Savant et le Politique</cite>, 1919.<span class="c">Le monopole de la violence physique légitime.</span></li>
+<li><i class="k k-rech">Recherche</i>ARENDT Hannah, <cite>Du mensonge à la violence</cite>, 1972.<span class="c">Distinction entre pouvoir et violence.</span></li>
+<li><i class="k k-rech">Recherche</i>HOBBES Thomas, <cite>Léviathan</cite>, 1651.</li>
+<li><i class="k k-rech">Recherche</i>MATHIEU Lilian, <cite>Comment lutter ? Sociologie et mouvements sociaux</cite>, Textuel. <a href="https://halshs.archives-ouvertes.fr/halshs-00851628v1/file/A_A_discorde_20_mathieu.pdf">Lien HAL</a></li>
+</ul></details>
+<details class="cat" open=""><summary>Articles scientifiques</summary><ul class="bib">
+<li><i class="k k-rech">Recherche</i>GUIBET LAFAYE Caroline, « Légitimer, rationaliser, expliquer la violence politique », <cite>Sociologie et sociétés</cite>, vol. 49, n° 1, 2017. <a href="https://erudit.org/fr/revues/socsoc/2017-v49-n1-socsoc03347/1042817ar.pdf">Lien</a></li>
+<li><i class="k k-rech">Recherche</i>CEFAÏ Daniel, « Comment se mobilise-t-on ? », <cite>Sociologie et sociétés</cite>, vol. 41, n° 2, 2009. <a href="https://erudit.org/fr/revues/socsoc/2009-v41-n2-socsoc3594/039267ar.pdf">Lien</a></li>
+<li><i class="k k-rech">Recherche</i>FILLIEULE Olivier, JOBARD Fabien, « De l'isolement à l'asphyxie. La gestion policière des manifestations, 2016-2026 », <cite>La Vie des idées</cite>, novembre 2026. <a href="https://laviedesidees.fr/IMG/pdf/20261120_police-2.pdf">Lien</a></li>
+</ul></details>
+<details class="cat" open=""><summary>Rapports et textes officiels</summary><ul class="bib">
+<li><i class="k k-inst">Institution</i>Ministère de la Justice, <cite>Étude sur le mouvement lycéen 2026</cite>. <a href="https://www.justice.gouv.fr/sites/default/files/2026-11/etude_mouvement_lyceen_2026.pdf">Lien</a></li>
+<li><i class="k k-inst">Institution</i>INJEP / CRÉDOC, Baromètre DJEPVA sur la jeunesse 2024 et 2025. <a href="https://www.digischool.fr/articles/orientation/vie-etudiante/barometre-jeunesse-djepva-2024">2024</a> · <a href="https://www.vie-publique.fr/en-bref/300215-des-jeunes-moins-optimistes-en-2025">2025</a></li>
+<li><i class="k k-inst">Institution</i>Assemblée nationale, audition d'Isabelle Sommier, 2023. <a href="https://www.assemblee-nationale.fr/dyn/opendata/CRCANR5L16S2023PO823753N006.html">Lien</a></li>
+<li><i class="k k-inst">Institution</i>Assemblée nationale, rapport d'information sur la violence politique. <a href="https://www.assemblee-nationale.fr/dyn/16/rapports/cion_lois/l16b1864_rapport-information.pdf">Lien</a></li>
+<li><i class="k k-inst">Institution</i>Défenseur des droits, communiqué du 10 octobre 2026 (via Pass Éducation). <a href="https://www.pass-education.fr/impact/officiel/mobilisations-lyceennes-le-defenseur-des-droits-surveille-les-interven/">Lien</a></li>
+<li><i class="k k-jur">Juridique</i>Code pénal, article 431-22 (intrusion dans un établissement scolaire).</li>
+</ul></details>
+<details class="cat" open=""><summary>ONG et syndicats</summary><ul class="bib">
+<li><i class="k k-eng">Engagé</i>Amnesty International, « Mouvement lycéen : point sur la situation », 2026. <a href="https://www.amnesty.fr/actualites/france-mouvement-lyceens-blocus-lycees-point-sur-la-situation/">Lien</a></li>
+<li><i class="k k-eng">Engagé</i>Amnesty International, communiqué sur l'usage disproportionné de la force. <a href="https://www.amnesty.fr/communiques/amnesty-international-denonce-lusage-disproportionne-de-la-force-contre-les-manifestations-lyceennes/">Lien</a></li>
+<li><i class="k k-eng">Engagé</i>Human Rights Watch, « Les manifestations des lycéens français accueillies par un recours excessif à la force », 14 oct. 2026. <a href="https://hrw.org/fr/news/2026/10/14/les-manifestations-des-lyceens-francais-accueillies-par-un-recours-excessif-a-la">Lien</a></li>
+<li><i class="k k-eng">Engagé</i>SNES-FSU, récits d'interventions policières. <a href="https://www.snes.edu/?p=204102">Lien</a></li>
+</ul></details>
+<details class="cat" open=""><summary>Analyses juridiques</summary><ul class="bib">
+<li><i class="k k-jur">Juridique</i>Club des juristes, « Blocage d'un lycée : que dit la loi ? ». <a href="https://www.leclubdesjuristes.com/droit/blocage-dun-lycee-que-dit-la-loi-17847/">Lien</a></li>
+<li><i class="k k-jur">Juridique</i>Club des juristes, « Manifestations lycéennes : la minorité change-t-elle les règles du maintien de l'ordre ? ». <a href="https://www.leclubdesjuristes.com/justice/manifestations-lyceennes-la-minorite-change-t-elle-les-regles-du-maintien-de-lordre-17838/">Lien</a></li>
+<li><i class="k k-jur">Juridique</i>SAPORI Julien, « Blocus des lycées : comment désamorcer une escalade inédite de la violence ? », <cite>Actu-Juridique</cite>, 12 oct. 2026. <a href="https://www.actu-juridique.fr/justice/police-justice/blocus-des-lycees-comment-desamorcer-une-escalade-inedite-de-la-violence/">Lien</a><span class="c">Point de vue d'un ancien commissaire.</span></li>
+</ul></details>
+<details class="cat" open=""><summary>Presse</summary><ul class="bib">
+<li><i class="k k-pre">Presse</i>LCP, « Blocages de lycées : "Rien ne légitime la violence", réagit Emmanuel Macron », 30 sept. 2026. <a href="https://lcp.fr/actualites/blocages-de-lycees-rien-ne-legitime-la-violence-reagit-emmanuel-macron-442723">Lien</a></li>
+<li><i class="k k-pre">Presse</i>KAGNI Maxence, « Blocage des lycées : Matignon évoque des "violences urbaines" », <cite>LCP</cite>, 1er oct. 2026. <a href="https://lcp.fr/actualites/blocage-des-lycees-matignon-evoque-des-violences-urbaines-et-denonce-une-manoeuvre-de">Lien</a></li>
+<li><i class="k k-pre">Presse</i>Public Sénat, « Blocus des lycées : une fois sorti du tube, le dentifrice ne rentre plus » (Robi Morder, Valérie Becquet). <a href="https://www.publicsenat.fr/actualites/politique/blocus-des-lycees-une-fois-sorti-du-tube-le-dentifrice-ne-rentre-plus">Lien</a></li>
+<li><i class="k k-pre">Presse</i>Public Sénat, « Colère lycéenne : Bruno Retailleau suggère de dissoudre LFI ». <a href="https://www.publicsenat.fr/actualites/politique/colere-lyceenne-bruno-retailleau-suggere-de-dissoudre-lfi-est-ce-possible">Lien</a></li>
+<li><i class="k k-pre">Presse</i>ILARIO Marine, « "On n'a pas signé pour ça" : les personnels de direction éprouvés », <cite>L'Étudiant</cite>, 16 nov. 2026. <a href="https://www.letudiant.fr/educpros/actualite/on-n-a-pas-signe-pour-ca-les-personnels-de-direction-eprouves-par-les-violences-dans-les-lycees.html">Lien</a></li>
+<li><i class="k k-pre">Presse</i>L'Étudiant, tribune des étudiants en journalisme. <a href="https://www.letudiant.fr/etudes/ecoles-specialisees/on-est-scandalises-les-etudiants-en-journalisme-denoncent-le-traitement-mediatique-des-mobilisations.html">Lien</a></li>
+<li><i class="k k-pre">Presse</i>SOLARI Estelle, « Blocus des lycées : le syndicat des avocats dénonce les méthodes de la police », <cite>Sud Radio</cite>. <a href="https://www.sudradio.fr/sud-radio/blocus-des-lycees-le-syndicat-des-avocats-denonce-les-methodes-de-la-police">Lien</a></li>
+<li><i class="k k-pre">Presse</i>Sud Radio, « Mouvement lycéen : "Parfois, ce ne sont pas nos élèves" ». <a href="https://www.sudradio.fr/societe/mouvement-lyceen-parfois-ce-ne-sont-pas-nos-eleves">Lien</a></li>
+<li><i class="k k-pre">Presse</i>AFP via Dhnet, « Contestation de la jeunesse : le gouvernement durcit le ton », 16 nov. 2026. <a href="https://www.dhnet.be/dernieres-depeches/2026/11/16/contestation-de-la-jeunesse-le-gouvernement-durcit-le-ton-face-aux-violences-B52IKJDFPBCHBKZFWFBI2SQ2SM/">Lien</a></li>
+<li><i class="k k-eng">Engagé</i>RABATÉ Ulysse, « Mobilisation des lycées : les quartiers populaires à l'avant-garde », <cite>Politis</cite>, 30 sept. 2026. <a href="https://www.politis.fr/articles/2026/09/analyse-mobilisation-lycees-quartiers-populaires-avant-garde/">Lien</a><span class="c">Journal de gauche.</span></li>
+<li><i class="k k-eng">Engagé</i><cite>Politis</cite>, entretien avec Robi Morder, 2 oct. 2026. <a href="https://www.politis.fr/articles/2026/10/entretien-robi-morder-mobilisation-lyceenne-le-dispositif-securitaire-est-totalement-disproportionne/">Lien</a></li>
+<li><i class="k k-eng">Engagé</i><cite>Reporterre</cite>, « Des lycéens contre les violences policières : le blocus est notre seul moyen », 2016. <a href="https://reporterre.net/Des-lyceens-contre-les-violences-policieres-Le-blocus-est-notre-seul-moyen-d">Lien</a></li>
+</ul></details>
+<details class="cat" open=""><summary>Sites de référence</summary><ul class="bib">
+<li><i class="k k-eng">Engagé</i>Fondation Jean-Jaurès, « Qui aurait pu prédire ? ». <a href="https://www.jean-jaures.org/publication/qui-aurait-pu-predire-lire-la-mobilisation-lyceenne-a-lechelle-internationale/">Lien</a><span class="c">Fondation proche du centre gauche.</span></li>
+<li><i class="k k-rech">Recherche</i>Schoolmouv, « L'évolution des formes de l'action collective ». <a href="https://www.schoolmouv.fr/cours/l-evolution-des-formes-de-l-action-collective/">Lien</a></li>
+<li><i class="k k-pre">Presse</i>Planète Grandes Écoles, état du mouvement en 2026. <a href="https://www.planetegrandesecoles.com/?p=130753">Lien</a></li>
+</ul></details>
+<nav aria-label="Chapitres voisins" class="pager"><a class="pv" href="#incertitudes"><span>Précédent</span>10. Zones d'incertitude</a><a class="nx" href="#demarche"><span>Suivant</span>Notre démarche</a></nav>
+</div>
+</section>
+<!-- ============ DÉMARCHE ============ -->
+
+<section class="view" id="demarche">
+<header class="ch"><p class="no">Méthode</p><h1>Notre démarche</h1><p class="chapo">Comment nous avons construit cette cartographie.</p></header>
+<div class="body">
+<h2>Qu'est-ce qu'une cartographie des controverses ?</h2>
+<p>Une controverse est un débat dans lequel plusieurs points de vue légitimes s'affrontent sur une question qui n'est pas tranchée. La cartographie, méthode développée notamment par le sociologue Bruno Latour, consiste à repérer les acteurs, leurs positions et leurs raisons profondes, puis à les présenter de façon impartiale. Elle ne cherche pas à donner raison à un camp, mais à « dépassionner » le débat.</p>
+<p>Notre approche s'inscrit dans un pluralisme critique : chaque point de vue éclaire une partie du réel, et c'est en les confrontant qu'on s'approche d'une vision plus complète. Ce n'est pas du relativisme : nous ne disons pas que tous les avis se valent, mais qu'aucun ne suffit seul.</p>
+<h2>Comment nous avons travaillé</h2>
+<ol class="steps">
+<li><b>Revue de presse</b>Relevé des articles parus depuis septembre 2026, classés par acteur.</li>
+<li><b>Recherche théorique</b>Ouvrages et articles d'histoire, de philosophie et de sociologie.</li>
+<li><b>Entretiens</b><mark class="todo">nombre</mark> personnes interrogées avec une grille de questions commune.</li>
+<li><b>Analyse</b>Fiches acteurs selon un modèle unique, cas concrets, synthèse des désaccords.</li>
+</ol>
+<h2>Comment nous avons veillé à la neutralité</h2>
+<ul class="neutral">
+<li>Chaque acteur est présenté avec la même structure et la même longueur.</li>
+<li>Les violences des manifestants et celles des forces de l'ordre sont traitées côte à côte.</li>
+<li>L'orientation de chaque source est indiquée dans la bibliographie.</li>
+<li>Les faits contestés portent un statut : avéré, allégué ou enquête en cours.</li>
+<li>Un membre du groupe a relu l'ensemble du site pour vérifier son impartialité.</li>
+</ul>
+<h2>L'équipe</h2>
+<p class="todo">À compléter : les noms des sept membres.</p>
+<p class="cap"><b>Tableau 6.</b> Répartition des rôles dans le groupe.</p><div class="tbl"><table class="stack">
+<thead><tr><th>Membre</th><th>Rôle</th><th>Acteur étudié</th></tr></thead>
+<tbody>
+<tr><td><mark class="todo">Nom</mark></td><td>Chef de projet</td><td>Gouvernement</td></tr>
+<tr><td><mark class="todo">Nom</mark></td><td>Revue de presse</td><td>Partis politiques</td></tr>
+<tr><td><mark class="todo">Nom</mark></td><td>Fondements historiques</td><td>Communauté éducative</td></tr>
+<tr><td><mark class="todo">Nom</mark></td><td>Fondements philosophiques et sociologiques</td><td>Juristes</td></tr>
+<tr><td><mark class="todo">Nom</mark></td><td>Cas concrets et entretiens</td><td>ONG et Défenseur des droits</td></tr>
+<tr><td><mark class="todo">Nom</mark></td><td>Webmaster</td><td>Forces de l'ordre</td></tr>
+<tr><td><mark class="todo">Nom</mark></td><td>Bibliographie et soutenance</td><td>Organisations lycéennes</td></tr>
+</tbody>
+</table></div>
+<nav aria-label="Chapitres voisins" class="pager"><a class="pv" href="#bibliographie"><span>Précédent</span>Bibliographie et sitographie</a></nav>
+</div>
+</section>
+</main></div>
+
+<footer class="foot"><div class="in">
+<p>Projet de cartographie des controverses, Centrale Lille, 2026-2027. Groupe : <mark class="todo">noms des 7 membres</mark>.</p>
+<p>Aucune photo de presse ni visage de mineur. Chaque information renvoie à sa source : voir la <a href="#bibliographie">bibliographie</a>.</p>
+</div></footer>
+<script>
+{
+  const root = document.documentElement;
+  root.classList.add('js');
+  const views = [...document.querySelectorAll('main > .view')];
+  const links = [...document.querySelectorAll('#toc a')];
+  const toc = document.getElementById('toc');
+  const tocBtn = document.getElementById('tocbtn');
+  const notesBtn = document.getElementById('notesbtn');
+  const base = "Jeunesse mobilisée";
+  function setNotes(hide){
+    root.classList.toggle('clean', hide);
+    notesBtn.setAttribute('aria-pressed', String(hide));
+    notesBtn.textContent = hide ? 'Afficher les notes de travail' : 'Masquer les notes de travail';
+    try { localStorage.setItem('jm-notes', hide ? 'hide' : 'show'); } catch (e) {}
+  }
+  let saved = null;
+  try { saved = localStorage.getItem('jm-notes'); } catch (e) {}
+  setNotes(saved === 'hide');
+  notesBtn.addEventListener('click', () => setNotes(!root.classList.contains('clean')));
+  tocBtn.addEventListener('click', () => {
+    const open = !toc.classList.contains('open');
+    toc.classList.toggle('open', open);
+    tocBtn.setAttribute('aria-expanded', String(open));
+  });
+  function show(){
+    const id = decodeURIComponent(location.hash.slice(1)) || 'accueil';
+    let target = document.getElementById(id);
+    let view = target ? target.closest('.view') : null;
+    if (!view) { view = views[0]; target = null; }
+    for (const v of views) v.hidden = v !== view;
+    const cur = target && target !== view && links.find(a => a.getAttribute('href') === '#' + target.id) ? '#' + target.id : '#' + view.id;
+    for (const a of links) {
+      if (a.getAttribute('href') === cur) a.setAttribute('aria-current', 'page');
+      else a.removeAttribute('aria-current');
+    }
+    toc.classList.remove('open');
+    tocBtn.setAttribute('aria-expanded', 'false');
+    const h1 = view.querySelector('h1');
+    document.title = view.id === 'accueil' || !h1 ? base : h1.textContent + ', ' + base;
+    if (target && target !== view) requestAnimationFrame(() => target.scrollIntoView());
+    else { window.scrollTo(0, 0); requestAnimationFrame(() => window.scrollTo(0, 0)); }
+  }
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+  window.addEventListener('hashchange', show);
+  window.addEventListener('load', show);
+  show();
+}
+</script>
+</body>
+</html>
